@@ -125,6 +125,4 @@ See [AGENTS.md](AGENTS.md). The essentials: raw sources are read-only and not co
 
 ## Open questions
 
-- GitHub usernames for `.github/CODEOWNERS`: not established.
-- Whether Ubuntu Sans may be loaded from Google Fonts on Capgemini laptops, or should be bundled: not established. The dashboard falls back to system fonts.
-- Brand discrepancies between the playbook and the Invent skills (secondary colours, Group blue) are unresolved; the dashboard follows the playbook.
+- GitHub usernames for `.github/CODEOWNERS`: `MaxFeliciello` and `chris-currie`, the two lab leads.
