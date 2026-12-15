@@ -1,0 +1,16 @@
+# Code owners: changes to rules and the dashboard need the other lead's approval.
+# Wiki content (wiki/**, outputs/**) has no owner, so it can be self-merged.
+#
+# TODO: replace the placeholders with both leads' GitHub usernames, then
+# uncomment, and turn on "Require review from Code Owners" in branch protection.
+#
+# /AGENTS.md          @lead-one @lead-two
+# /CLAUDE.md          @lead-one @lead-two
+# /SPEC.md            @lead-one @lead-two
+# /CONTRIBUTING.md    @lead-one @lead-two
+# /wiki/_templates/   @lead-one @lead-two
+# /index.html         @lead-one @lead-two
+# /dashboard/*.py     @lead-one @lead-two
+# /dashboard/*.css    @lead-one @lead-two
+# /dashboard/app.js   @lead-one @lead-two
+# /.github/           @lead-one @lead-two

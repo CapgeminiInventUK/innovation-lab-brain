@@ -1,0 +1,10 @@
+# Normalise line endings so Windows and macOS laptops produce the same diffs
+* text=auto eol=lf
+
+# Both leads append to the log; keep both sides on merge
+wiki/log.md merge=union
+
+# Generated files: rebuild on conflict, never hand-merge (see CONTRIBUTING.md)
+dashboard/data.js linguist-generated=true -diff
+dashboard/brain.json linguist-generated=true
+wiki/index.md linguist-generated=true
