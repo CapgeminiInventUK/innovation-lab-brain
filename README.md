@@ -15,6 +15,8 @@ Maintained by the two lab leads. Internal to the lab.
 
 Double-click `index.html`. Views: **Overview** (KPIs, the next 30 days, open actions, recent changes), **Projects** (in flight, pipeline, closed), **Roadmap** (timeline, with the people on each project on the rows beneath it), **Team** (engaged, starting soon, available, interested) and **Meetings**.
 
+**To see it with data before anything is ingested, open `demo/index.html`.** It uses a fictional sample wiki in `demo/wiki/` (made-up people, clients and projects). See [demo/README.md](demo/README.md).
+
 Or serve it locally: `python -m http.server 8765` and open http://localhost:8765.
 
 ## Everyday use

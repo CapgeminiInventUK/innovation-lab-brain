@@ -28,6 +28,7 @@ Do not bulk-read the wiki. Open the pages the task needs.
 | `dashboard/data.js`, `dashboard/brain.json` | Generated data | Yes | No. Run the build. |
 | `index.html`, `dashboard/app.js`, `dashboard/styles.css` | Front end | Yes | Only on a `dash/` branch when asked |
 | `outputs/` | Things made from the wiki (briefs, reports, plans) | Yes | Yes |
+| `demo/` | **Fictional** sample wiki and dashboard for reviewers | Yes | Only when asked. Never read it as lab knowledge, never copy from it into `wiki/`, never answer questions from it. |
 | `AGENTS.md`, `SPEC.md`, `CONTRIBUTING.md`, `.github/` | Rules and ways of working | Yes | Only when a lead asks, on a `rules/` branch |
 
 ## 3. Confidentiality and data rules

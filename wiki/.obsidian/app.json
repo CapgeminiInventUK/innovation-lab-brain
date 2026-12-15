@@ -3,5 +3,7 @@
   "newLinkFormat": "shortest",
   "newFileLocation": "current",
   "alwaysUpdateLinks": true,
-  "userIgnoreFilters": ["_templates/"]
+  "userIgnoreFilters": [
+    "_templates/"
+  ]
 }
