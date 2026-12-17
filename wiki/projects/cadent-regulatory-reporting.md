@@ -1,0 +1,68 @@
+---
+type: project
+title: "Cadent regulatory reporting (RRP)"
+status: qualifying
+stage: idea-qualification
+client: cadent
+lab_lead:
+start:
+end:
+likelihood:
+next_step: "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed"
+next_date:
+team: []
+milestones:
+  - date: 2026-11-30
+    label: "Intro call: AI in Strat & Reg (12:00 to 12:30)"
+tags: [client, energy, regulatory]
+aliases: ["Cadent intro", "OPP-002", "RRP"]
+sources: [2026-11-23-cadent-intro-invite, 2026-11-26-cadent-rrp-call-context, 2024-12-17-cadent-aejp04-rrp-annex, 2026-12-14-lab-activity-impact-review]
+updated: 2026-12-17
+---
+
+# Cadent regulatory reporting (RRP)
+
+## Summary
+
+ET&U colleagues on the Cadent account saw the Dig Routes demo and asked the lab to join a 30-minute intro on AI in regulatory reporting (RRP), the annual process of assembling data for Ofgem (Chris's account and the account growth lead's message). Cadent is reported to be exploring Copilot for RRP. The Activity and Impact Review reports an IGNITE workshop under discussion, with no signed agreement.
+
+## Scope and approach
+
+- In scope (proposed, Chris 2026-11-26): help with the RRP need in Cadent's AEJP04 annex; which parts is not established.
+- Out of scope: not established.
+- Lab method stage and what "done" looks like for this stage: one or two agreed areas of value, possibly an IGNITE workshop.
+
+## Team
+
+A lab colleague was to attend the 30 Nov call in Chris's place, as Chris was unavailable (Chris's account; not on the invite). Name not recorded.
+
+## Actions
+
+| Action | Owner | Due | Status | Source |
+| --- | --- | --- | --- | --- |
+| Attend the Cadent intro call for the lab (ACT-022) | not established (a lab colleague) | 2026-11-30 | open | [[2026-11-23-cadent-intro-invite]] |
+| Record the call outcome and next step | not established | not established | open | [[2026-12-14-lab-activity-impact-review]] |
+
+## Decisions
+
+| Date | Decision | Source |
+| --- | --- | --- |
+
+## Risks
+
+| Risk | Impact | Owner | Mitigation | Status |
+| --- | --- | --- | --- | --- |
+
+## Open questions
+
+- The invite says "AI in Strat & Reg"; Chris says "transformation piece"; the account lead says AI within RRP. Same scope? Narrowed, not settled.
+- ACT-019 (a possible ET&U proof of concept, on [[dig-routes]]) is the same RRP item (Chris's statement).
+- The AEJP04 annex appears to predate 2025; is it current?
+- RRP described as manual and painful is the account lead's opinion from prior experience at another network, not Cadent evidence.
+
+## Sources
+
+- [[2026-11-23-cadent-intro-invite]]
+- [[2026-11-26-cadent-rrp-call-context]]
+- [[2024-12-17-cadent-aejp04-rrp-annex]]
+- [[2026-12-14-lab-activity-impact-review]]
