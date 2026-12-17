@@ -6,7 +6,7 @@ stage: design-build
 client:
 lab_lead:
 start:
-end:
+end: 2027-02-28
 likelihood:
 next_step: "Investigate integration needs and agree a limited pilot"
 next_date:
@@ -64,6 +64,7 @@ Chris, Laison and Serena are working on CEMS (Massimo, 2026-12-17). A follow-up 
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 
 ## Risks
 

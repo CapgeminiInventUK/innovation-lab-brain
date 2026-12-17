@@ -19,3 +19,7 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 ## [2026-12-17] update | lab team assignments, WebDeck and Responsible AI skill | by Massimo
 - Pages: [[chris]], [[matt]], [[mo]], [[laison]], [[serena]], [[ridwan]], [[dhruv]], [[alex]], [[massimo-feliciello]], [[agentic-engineering-skills]], [[fde-capability]], [[cems]], [[grade-nhs]], [[agent-marketplace]], [[lab-showcase-website]], [[lab-second-brain]], [[coral-reef-aqualink]], [[cadent-regulatory-reporting]], [[webdeck]], [[responsible-ai-skill]]
 - Note: added nine lab members (first names only, at Chris's request) and their project assignments as stated by Massimo; set Oct 2026 to Mar 2027 dates on agentic engineering and FDE, 1 Dec start on Cadent; created WebDeck and Responsible AI skill projects.
+
+## [2026-12-17] update | in-flight end dates, HMRC and Cadent teams | by Massimo
+- Pages: [[agent-marketplace]], [[cems]], [[coral-reef-aqualink]], [[grade-nhs]], [[lab-second-brain]], [[fde-capability]], [[hmrc-ai-squad]], [[cadent-regulatory-reporting]], [[chris]], [[massimo-feliciello]]
+- Note: confirmed five projects in flight with an end date of 2027-02-28, moved FDE end to 2027-02-28; Chris on HMRC AI Squad with Florian as introducer; Max and Chris on Cadent with Kyle as introducer.

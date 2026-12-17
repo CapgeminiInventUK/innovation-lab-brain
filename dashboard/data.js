@@ -76,7 +76,7 @@ window.BRAIN = {
    "client": null,
    "lab_lead": null,
    "start": "2026-10-01",
-   "end": "2027-03-31",
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": "Bid-management pilot, anticipated January 2027",
    "next_date": null,
@@ -86,14 +86,14 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": "2026-10-01",
-     "to": "2027-03-31"
+     "to": "2027-02-28"
     },
     {
      "person": "mo",
      "role": "",
      "allocation": null,
      "from": "2026-10-01",
-     "to": "2027-03-31"
+     "to": "2027-02-28"
     }
    ],
    "milestones": [
@@ -126,6 +126,11 @@ window.BRAIN = {
     }
    ],
    "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    },
     {
      "date": "2026-11-25",
      "decision": "Agreed direction (reported): incubate, experiment and validate before engaging specialist organisational teams; the Group Industrialisation conversation is exploratory, not a claim to ownership",
@@ -179,7 +184,22 @@ window.BRAIN = {
    "likelihood": null,
    "next_step": "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "massimo-feliciello",
+     "role": "",
+     "allocation": null,
+     "from": "2026-12-01",
+     "to": null
+    },
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": "2026-12-01",
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-30",
@@ -242,7 +262,7 @@ window.BRAIN = {
    "client": null,
    "lab_lead": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": "Initial login and analytics version, then testing",
    "next_date": null,
@@ -252,7 +272,7 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     }
    ],
    "milestones": [],
@@ -272,7 +292,13 @@ window.BRAIN = {
      "source": "[[2026-11-26-copilot-weekly-review]]"
     }
    ],
-   "decisions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    }
+   ],
    "risks": [
     {
      "risk": "Login depends on a Group Security approved route (RISK-010)",
@@ -383,7 +409,7 @@ window.BRAIN = {
    "client": null,
    "lab_lead": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": "Investigate integration needs and agree a limited pilot",
    "next_date": null,
@@ -393,21 +419,21 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     },
     {
      "person": "laison",
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     },
     {
      "person": "serena",
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     }
    ],
    "milestones": [
@@ -436,7 +462,13 @@ window.BRAIN = {
      "source": "[[2026-11-26-copilot-weekly-review]]"
     }
    ],
-   "decisions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    }
+   ],
    "risks": [
     {
      "risk": "Unresolved product ownership, maintenance and support (RISK-004)",
@@ -471,7 +503,7 @@ window.BRAIN = {
    "client": null,
    "lab_lead": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": null,
    "next_date": null,
@@ -481,14 +513,14 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     },
     {
      "person": "alex",
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     }
    ],
    "milestones": [
@@ -506,7 +538,13 @@ window.BRAIN = {
      "source": "[[2026-12-14-lab-activity-impact-review]]"
     }
    ],
-   "decisions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    }
+   ],
    "risks": [],
    "tags": [
     "conservation",
@@ -768,7 +806,7 @@ window.BRAIN = {
    "client": "nhs",
    "lab_lead": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": "Evidence-led validation: scripted technical tests, scoring and evidence checks",
    "next_date": null,
@@ -778,21 +816,21 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     },
     {
      "person": "laison",
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     },
     {
      "person": "serena",
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     }
    ],
    "milestones": [
@@ -821,7 +859,13 @@ window.BRAIN = {
      "source": "[[2026-11-26-copilot-weekly-review]]"
     }
    ],
-   "decisions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    }
+   ],
    "risks": [
     {
      "risk": "Needs substantial work to be robust enough for its purpose (RISK-003); robustness not independently assessed",
@@ -871,7 +915,15 @@ window.BRAIN = {
    "likelihood": null,
    "next_step": "Provide technical CVs; confirm funding and the Product Owner",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-27",
@@ -967,7 +1019,7 @@ window.BRAIN = {
    "client": null,
    "lab_lead": null,
    "start": null,
-   "end": null,
+   "end": "2027-02-28",
    "likelihood": null,
    "next_step": "Load the baseline from Chris's export and agree ways of working",
    "next_date": null,
@@ -977,7 +1029,7 @@ window.BRAIN = {
      "role": "",
      "allocation": null,
      "from": null,
-     "to": null
+     "to": "2027-02-28"
     }
    ],
    "milestones": [
@@ -1000,6 +1052,11 @@ window.BRAIN = {
     }
    ],
    "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
+     "source": "lead"
+    },
     {
      "date": "2026-12-17",
      "decision": "Status moved from concept to active: the repository exists and holds the baseline (confirmed by Massimo, 2026-12-17)",
@@ -2017,6 +2074,25 @@ window.BRAIN = {
   {
    "date": "2026-12-17",
    "action": "update",
+   "subject": "in-flight end dates, HMRC and Cadent teams",
+   "by": "Massimo",
+   "pages": [
+    "agent-marketplace",
+    "cems",
+    "coral-reef-aqualink",
+    "grade-nhs",
+    "lab-second-brain",
+    "fde-capability",
+    "hmrc-ai-squad",
+    "cadent-regulatory-reporting",
+    "chris",
+    "massimo-feliciello"
+   ],
+   "note": "confirmed five projects in flight with an end date of 2027-02-28, moved FDE end to 2027-02-28; Chris on HMRC AI Squad with Florian as introducer; Max and Chris on Cadent with Kyle as introducer."
+  },
+  {
+   "date": "2026-12-17",
+   "action": "update",
    "subject": "lab team assignments, WebDeck and Responsible AI skill",
    "by": "Massimo",
    "pages": [
@@ -2165,14 +2241,9 @@ window.BRAIN = {
   "webdeck": "2026-12-17"
  },
  "warnings": [
-  "wiki/projects/agent-marketplace.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/cems.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/coral-reef-aqualink.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/dig-routes.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/dwp-tell-us-once.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/grade-nhs.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/hmrc-ai-squad.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/lab-second-brain.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/lab-showcase-website.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/responsible-ai-skill.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/webdeck.md: no start or end date, so it is missing from the roadmap"

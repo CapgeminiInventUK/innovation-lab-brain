@@ -10,7 +10,17 @@ end:
 likelihood:
 next_step: "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed"
 next_date:
-team: []
+team:
+  - person: massimo-feliciello
+    role:
+    allocation:
+    from:
+    to:
+  - person: chris
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-12-01
     label: "Qualification started (Massimo, 2026-12-17)"
@@ -36,7 +46,9 @@ ET&U colleagues on the Cadent account saw the Dig Routes demo and asked the lab 
 
 ## Team
 
-A lab colleague was to attend the 30 Nov call in Chris's place, as Chris was unavailable (Chris's account; not on the invite). Name not recorded.
+- **Lab:** Max and Chris are the lab members engaged on this (Massimo, 2026-12-17).
+- **Introducer:** Kyle introduced the Cadent work to the lab (Massimo, 2026-12-17). Not a lab member, so no person page.
+- Earlier: a lab colleague was to attend the 30 Nov call in Chris's place (Chris's account; not on the invite).
 
 ## Actions
 

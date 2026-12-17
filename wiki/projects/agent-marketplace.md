@@ -6,7 +6,7 @@ stage: design-build
 client:
 lab_lead:
 start:
-end:
+end: 2027-02-28
 likelihood:
 next_step: "Initial login and analytics version, then testing"
 next_date:
@@ -50,6 +50,7 @@ Laison is working on the Agent Library (Massimo, 2026-12-17). The 23 to 25 Nov r
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 
 ## Risks
 

@@ -6,7 +6,7 @@ stage: design-build
 client: nhs
 lab_lead:
 start:
-end:
+end: 2027-02-28
 likelihood:
 next_step: "Evidence-led validation: scripted technical tests, scoring and evidence checks"
 next_date:
@@ -64,6 +64,7 @@ Chris, Laison and Serena are working on GRADE (Massimo, 2026-12-17). Validation 
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 
 ## Risks
 

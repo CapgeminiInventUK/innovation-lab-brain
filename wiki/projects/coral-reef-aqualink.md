@@ -6,7 +6,7 @@ stage: design-build
 client:
 lab_lead:
 start:
-end:
+end: 2027-02-28
 likelihood:
 next_step:
 next_date:
@@ -56,6 +56,7 @@ Dhruv and Alex are working on Coral Reef (Massimo, 2026-12-17).
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 
 ## Risks
 

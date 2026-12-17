@@ -10,7 +10,12 @@ end:
 likelihood:
 next_step: "Provide technical CVs; confirm funding and the Product Owner"
 next_date:
-team: []
+team:
+  - person: chris
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-27
     label: "HMRC Innovation opportunity call"
@@ -36,6 +41,8 @@ The HMRC Digital Portfolio lead wants a small AI squad within Digital for roughl
 
 ## Team
 
+- **Lab:** Chris is working on this (Massimo, 2026-12-17).
+- **Introducer:** Florian brought the opportunity to the lab (Massimo, 2026-12-17). Not a lab member, so no person page.
 - **Product Owner:** a Capgemini colleague said on 2026-12-03 he may be free in January; Chris endorsed him for the lab in early December (Chris's decision). Appointment not confirmed. Name not recorded.
 - **Mid-weight developer:** to mentor HMRC developers and introduce IGNITE practices. CVs requested; no appointment.
 

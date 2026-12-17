@@ -6,7 +6,7 @@ stage: design-build
 client:
 lab_lead:
 start: 2026-10-01
-end: 2027-03-31
+end: 2027-02-28
 likelihood:
 next_step: "Bid-management pilot, anticipated January 2027"
 next_date:
@@ -44,7 +44,7 @@ A proposed Forward Deployed Engineering (FDE) lifecycle, skills, roles and GitHu
 
 ## Team
 
-Run by Matt and Mo, October 2026 to March 2027 (from "same for FDE", Massimo 2026-12-17).
+Run by Matt and Mo, from October 2026 to the end of February 2027 (start from "same for FDE", end from "end of February", Massimo 2026-12-17).
 
 ## Actions
 
@@ -58,6 +58,7 @@ Run by Matt and Mo, October 2026 to March 2027 (from "same for FDE", Massimo 202
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 | 2026-11-25 | Agreed direction (reported): incubate, experiment and validate before engaging specialist organisational teams; the Group Industrialisation conversation is exploratory, not a claim to ownership | [[2026-11-26-copilot-weekly-review]] |
 
 ## Risks

@@ -6,7 +6,7 @@ stage: design-build
 client:
 lab_lead:
 start:
-end:
+end: 2027-02-28
 likelihood:
 next_step: "Load the baseline from Chris's export and agree ways of working"
 next_date:
@@ -53,6 +53,7 @@ Massimo (Max) is doing the second brain work (Massimo, 2026-12-17). Chris and Ma
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Confirmed in flight (active); end date set to 2027-02-28 (from "end of February", Massimo 2026-12-17) | lead |
 | 2026-12-17 | Status moved from concept to active: the repository exists and holds the baseline (confirmed by Massimo, 2026-12-17) | lead |
 
 ## Risks
