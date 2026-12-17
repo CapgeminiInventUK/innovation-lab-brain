@@ -54,7 +54,7 @@ Chris (2026-12-14): "breadth plus conversion": the lab explores widely and creat
 ## Open questions
 
 - Contradictions with other sources: ARC / BISCA pilot, Coral Reef grant receipt, HMRC CV request; see project pages.
-- Items with no page yet: Bupa SLM, WebDeck, CAIT, Project Sherpa, corrosion identification, Gov Wallet, KILLS/Shelves, General Electric. Whether any need a project page is for a lead to decide.
+- Items with no page yet: Bupa SLM, CAIT, Project Sherpa, corrosion identification, Gov Wallet, KILLS/Shelves, General Electric. Whether any need a project page is for a lead to decide.
 
 ## Left out
 

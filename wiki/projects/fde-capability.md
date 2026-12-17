@@ -5,12 +5,22 @@ status: active
 stage: design-build
 client:
 lab_lead:
-start:
-end:
+start: 2026-10-01
+end: 2027-03-31
 likelihood:
 next_step: "Bid-management pilot, anticipated January 2027"
 next_date:
-team: []
+team:
+  - person: matt
+    role:
+    allocation:
+    from:
+    to:
+  - person: mo
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-06
     label: "FDE internal alignment discussion"
@@ -34,7 +44,7 @@ A proposed Forward Deployed Engineering (FDE) lifecycle, skills, roles and GitHu
 
 ## Team
 
-Not established.
+Run by Matt and Mo, October 2026 to March 2027 (from "same for FDE", Massimo 2026-12-17).
 
 ## Actions
 

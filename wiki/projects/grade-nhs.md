@@ -10,7 +10,22 @@ end:
 likelihood:
 next_step: "Evidence-led validation: scripted technical tests, scoring and evidence checks"
 next_date:
-team: []
+team:
+  - person: chris
+    role:
+    allocation:
+    from:
+    to:
+  - person: laison
+    role:
+    allocation:
+    from:
+    to:
+  - person: serena
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-02
     label: "Optimisation for an NHS use case reported (sprint review)"
@@ -36,7 +51,7 @@ GRADE is an AI-driven assessment coach for GDS-style service assessment readines
 
 ## Team
 
-Not established. Validation was named in the 24 Nov report against Chris and two colleagues (names not recorded).
+Chris, Laison and Serena are working on GRADE (Massimo, 2026-12-17). Validation was named in the 24 Nov report against Chris and two colleagues.
 
 ## Actions
 

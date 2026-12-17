@@ -3,6 +3,236 @@
  "as_of": "2026-12-17",
  "projects": [
   {
+   "slug": "agentic-engineering-skills",
+   "path": "wiki/projects/agentic-engineering-skills.md",
+   "title": "Agentic engineering skills repository",
+   "status": "active",
+   "stage": "design-build",
+   "client": null,
+   "lab_lead": null,
+   "start": "2026-10-01",
+   "end": "2027-03-31",
+   "likelihood": null,
+   "next_step": "Test the Grill Me skill and validate the process on a real use case",
+   "next_date": null,
+   "team": [
+    {
+     "person": "massimo-feliciello",
+     "role": "",
+     "allocation": null,
+     "from": "2026-10-01",
+     "to": "2027-03-31"
+    }
+   ],
+   "milestones": [
+    {
+     "date": "2026-11-02",
+     "label": "Skills repository established (reported)"
+    }
+   ],
+   "actions": [
+    {
+     "action": "Validate the engineering skills process through a real use case, such as bid management (ACT-016)",
+     "owner": "not established (three colleagues named in report)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    }
+   ],
+   "decisions": [],
+   "risks": [
+    {
+     "risk": "Token availability limits extensive automated testing (RISK-012)",
+     "impact": "test coverage",
+     "owner": "not established",
+     "mitigation": "not established",
+     "status": "open"
+    }
+   ],
+   "tags": [
+    "internal",
+    "agentic",
+    "reusable-asset"
+   ],
+   "aliases": [
+    "Agentic Engineering",
+    "INIT-010",
+    "engineering skills"
+   ],
+   "sources": [
+    "2026-11-12-lab-evidence-pack",
+    "2026-11-26-copilot-weekly-review"
+   ],
+   "summary": "A delivery skills repository with user-level and administration skills, established by 2026-11-02 (reported). During 2026-11-20 to 25, engineering specification skills, a skill called \"Grill Me\" and a reusable repository progressed, with an evaluation-specification skill under discussion. It is practical experimentati…",
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "fde-capability",
+   "path": "wiki/projects/fde-capability.md",
+   "title": "FDE capability and playbook",
+   "status": "active",
+   "stage": "design-build",
+   "client": null,
+   "lab_lead": null,
+   "start": "2026-10-01",
+   "end": "2027-03-31",
+   "likelihood": null,
+   "next_step": "Bid-management pilot, anticipated January 2027",
+   "next_date": null,
+   "team": [
+    {
+     "person": "matt",
+     "role": "",
+     "allocation": null,
+     "from": "2026-10-01",
+     "to": "2027-03-31"
+    },
+    {
+     "person": "mo",
+     "role": "",
+     "allocation": null,
+     "from": "2026-10-01",
+     "to": "2027-03-31"
+    }
+   ],
+   "milestones": [
+    {
+     "date": "2026-11-06",
+     "label": "FDE internal alignment discussion"
+    }
+   ],
+   "actions": [
+    {
+     "action": "Prepare the FDE alignment presentation (ACT-005)",
+     "owner": "not established (a colleague volunteered)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-12-lab-evidence-pack]]"
+    },
+    {
+     "action": "Prepare an agenda that makes the FDEOps engagement boundary explicit (ACT-012)",
+     "owner": "Chris (named in report, with two colleagues)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    },
+    {
+     "action": "Prepare the bid-management FDE pilot (ACT-020)",
+     "owner": "not established (three colleagues named in report)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    }
+   ],
+   "decisions": [
+    {
+     "date": "2026-11-25",
+     "decision": "Agreed direction (reported): incubate, experiment and validate before engaging specialist organisational teams; the Group Industrialisation conversation is exploratory, not a claim to ownership",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    }
+   ],
+   "risks": [
+    {
+     "risk": "FDE work must align with existing engineering capability, not assume authority to set standards (RISK-008)",
+     "impact": "stakeholder alignment",
+     "owner": "not established",
+     "mitigation": "exploratory engagement only",
+     "status": "open"
+    },
+    {
+     "risk": "API access, partnership contacts, stakeholder alignment and ownership boundaries unresolved; commercial sensitivities noted (RISK-011)",
+     "impact": "pilot timing",
+     "owner": "not established",
+     "mitigation": "not established",
+     "status": "open"
+    }
+   ],
+   "tags": [
+    "internal",
+    "fde",
+    "ways-of-working"
+   ],
+   "aliases": [
+    "FDE playbook",
+    "FDEOps",
+    "INIT-011",
+    "Forward Deployed Engineering"
+   ],
+   "sources": [
+    "2026-11-12-lab-evidence-pack",
+    "2026-11-26-copilot-weekly-review"
+   ],
+   "summary": "A proposed Forward Deployed Engineering (FDE) lifecycle, skills, roles and GitHub-based playbook (Markdown and YAML). Version two of the framework was reported nearing completion on 2026-11-19 to 25, with bid management as a practical pilot. The lab develops the engagement dimension collaboratively, not as a competing…",
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "cadent-regulatory-reporting",
+   "path": "wiki/projects/cadent-regulatory-reporting.md",
+   "title": "Cadent regulatory reporting (RRP)",
+   "status": "qualifying",
+   "stage": "idea-qualification",
+   "client": "cadent",
+   "lab_lead": null,
+   "start": "2026-12-01",
+   "end": null,
+   "likelihood": null,
+   "next_step": "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed",
+   "next_date": null,
+   "team": [],
+   "milestones": [
+    {
+     "date": "2026-11-30",
+     "label": "Intro call: AI in Strat & Reg (12:00 to 12:30)"
+    },
+    {
+     "date": "2026-12-01",
+     "label": "Qualification started (Massimo, 2026-12-17)"
+    }
+   ],
+   "actions": [
+    {
+     "action": "Attend the Cadent intro call for the lab (ACT-022)",
+     "owner": "not established (a lab colleague)",
+     "due": "2026-11-30",
+     "status": "open",
+     "source": "[[2026-11-23-cadent-intro-invite]]"
+    },
+    {
+     "action": "Record the call outcome and next step",
+     "owner": "not established",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-12-14-lab-activity-impact-review]]"
+    }
+   ],
+   "decisions": [
+    {
+     "date": "2026-12-01",
+     "decision": "Qualification started; project start set to 1 December (from \"start of December\", confirmed by Massimo, 2026-12-17)",
+     "source": "lead"
+    }
+   ],
+   "risks": [],
+   "tags": [
+    "client",
+    "energy",
+    "regulatory"
+   ],
+   "aliases": [
+    "Cadent intro",
+    "OPP-002",
+    "RRP"
+   ],
+   "sources": [
+    "2026-11-23-cadent-intro-invite",
+    "2026-11-26-cadent-rrp-call-context",
+    "2024-12-17-cadent-aejp04-rrp-annex",
+    "2026-12-14-lab-activity-impact-review"
+   ],
+   "summary": "ET&U colleagues on the Cadent account saw the Dig Routes demo and asked the lab to join a 30-minute intro on AI in regulatory reporting (RRP), the annual process of assembling data for Ofgem (Chris's account and the account growth lead's message). Cadent is reported to be exploring Copilot for RRP. The Activity and Im…",
+   "updated": "2026-12-17"
+  },
+  {
    "slug": "agent-marketplace",
    "path": "wiki/projects/agent-marketplace.md",
    "title": "Agent Marketplace",
@@ -15,7 +245,15 @@
    "likelihood": null,
    "next_step": "Initial login and analytics version, then testing",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "laison",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [],
    "actions": [
     {
@@ -58,62 +296,6 @@
     "2026-12-14-lab-activity-impact-review"
    ],
    "summary": "A lab-built repository of agents. Login and analytics work resumed on 2026-11-23 to 25, including a reusable organisational authentication pattern for internal lab applications, with an initial version targeted before Christmas (reported). The Activity and Impact Review reports a BT-wide trial. \"Agent Library\" and \"Ag…",
-   "updated": "2026-12-17"
-  },
-  {
-   "slug": "agentic-engineering-skills",
-   "path": "wiki/projects/agentic-engineering-skills.md",
-   "title": "Agentic engineering skills repository",
-   "status": "active",
-   "stage": "design-build",
-   "client": null,
-   "lab_lead": null,
-   "start": null,
-   "end": null,
-   "likelihood": null,
-   "next_step": "Test the Grill Me skill and validate the process on a real use case",
-   "next_date": null,
-   "team": [],
-   "milestones": [
-    {
-     "date": "2026-11-02",
-     "label": "Skills repository established (reported)"
-    }
-   ],
-   "actions": [
-    {
-     "action": "Validate the engineering skills process through a real use case, such as bid management (ACT-016)",
-     "owner": "not established (three colleagues named in report)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    }
-   ],
-   "decisions": [],
-   "risks": [
-    {
-     "risk": "Token availability limits extensive automated testing (RISK-012)",
-     "impact": "test coverage",
-     "owner": "not established",
-     "mitigation": "not established",
-     "status": "open"
-    }
-   ],
-   "tags": [
-    "internal",
-    "agentic",
-    "reusable-asset"
-   ],
-   "aliases": [
-    "Agentic Engineering",
-    "INIT-010",
-    "engineering skills"
-   ],
-   "sources": [
-    "2026-11-12-lab-evidence-pack",
-    "2026-11-26-copilot-weekly-review"
-   ],
-   "summary": "A delivery skills repository with user-level and administration skills, established by 2026-11-02 (reported). During 2026-11-20 to 25, engineering specification skills, a skill called \"Grill Me\" and a reusable repository progressed, with an evaluation-specification skill under discussion. It is practical experimentati…",
    "updated": "2026-12-17"
   },
   {
@@ -192,63 +374,6 @@
    "updated": "2026-12-17"
   },
   {
-   "slug": "cadent-regulatory-reporting",
-   "path": "wiki/projects/cadent-regulatory-reporting.md",
-   "title": "Cadent regulatory reporting (RRP)",
-   "status": "qualifying",
-   "stage": "idea-qualification",
-   "client": "cadent",
-   "lab_lead": null,
-   "start": null,
-   "end": null,
-   "likelihood": null,
-   "next_step": "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed",
-   "next_date": null,
-   "team": [],
-   "milestones": [
-    {
-     "date": "2026-11-30",
-     "label": "Intro call: AI in Strat & Reg (12:00 to 12:30)"
-    }
-   ],
-   "actions": [
-    {
-     "action": "Attend the Cadent intro call for the lab (ACT-022)",
-     "owner": "not established (a lab colleague)",
-     "due": "2026-11-30",
-     "status": "open",
-     "source": "[[2026-11-23-cadent-intro-invite]]"
-    },
-    {
-     "action": "Record the call outcome and next step",
-     "owner": "not established",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-12-14-lab-activity-impact-review]]"
-    }
-   ],
-   "decisions": [],
-   "risks": [],
-   "tags": [
-    "client",
-    "energy",
-    "regulatory"
-   ],
-   "aliases": [
-    "Cadent intro",
-    "OPP-002",
-    "RRP"
-   ],
-   "sources": [
-    "2026-11-23-cadent-intro-invite",
-    "2026-11-26-cadent-rrp-call-context",
-    "2024-12-17-cadent-aejp04-rrp-annex",
-    "2026-12-14-lab-activity-impact-review"
-   ],
-   "summary": "ET&U colleagues on the Cadent account saw the Dig Routes demo and asked the lab to join a 30-minute intro on AI in regulatory reporting (RRP), the annual process of assembling data for Ofgem (Chris's account and the account growth lead's message). Cadent is reported to be exploring Copilot for RRP. The Activity and Im…",
-   "updated": "2026-12-17"
-  },
-  {
    "slug": "cems",
    "path": "wiki/projects/cems.md",
    "title": "CEMS",
@@ -261,7 +386,29 @@
    "likelihood": null,
    "next_step": "Investigate integration needs and agree a limited pilot",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "laison",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "serena",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-02",
@@ -327,7 +474,22 @@
    "likelihood": null,
    "next_step": null,
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "dhruv",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "alex",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-02",
@@ -597,90 +759,6 @@
    "updated": "2026-12-17"
   },
   {
-   "slug": "fde-capability",
-   "path": "wiki/projects/fde-capability.md",
-   "title": "FDE capability and playbook",
-   "status": "active",
-   "stage": "design-build",
-   "client": null,
-   "lab_lead": null,
-   "start": null,
-   "end": null,
-   "likelihood": null,
-   "next_step": "Bid-management pilot, anticipated January 2027",
-   "next_date": null,
-   "team": [],
-   "milestones": [
-    {
-     "date": "2026-11-06",
-     "label": "FDE internal alignment discussion"
-    }
-   ],
-   "actions": [
-    {
-     "action": "Prepare the FDE alignment presentation (ACT-005)",
-     "owner": "not established (a colleague volunteered)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-12-lab-evidence-pack]]"
-    },
-    {
-     "action": "Prepare an agenda that makes the FDEOps engagement boundary explicit (ACT-012)",
-     "owner": "Chris (named in report, with two colleagues)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    },
-    {
-     "action": "Prepare the bid-management FDE pilot (ACT-020)",
-     "owner": "not established (three colleagues named in report)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    }
-   ],
-   "decisions": [
-    {
-     "date": "2026-11-25",
-     "decision": "Agreed direction (reported): incubate, experiment and validate before engaging specialist organisational teams; the Group Industrialisation conversation is exploratory, not a claim to ownership",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    }
-   ],
-   "risks": [
-    {
-     "risk": "FDE work must align with existing engineering capability, not assume authority to set standards (RISK-008)",
-     "impact": "stakeholder alignment",
-     "owner": "not established",
-     "mitigation": "exploratory engagement only",
-     "status": "open"
-    },
-    {
-     "risk": "API access, partnership contacts, stakeholder alignment and ownership boundaries unresolved; commercial sensitivities noted (RISK-011)",
-     "impact": "pilot timing",
-     "owner": "not established",
-     "mitigation": "not established",
-     "status": "open"
-    }
-   ],
-   "tags": [
-    "internal",
-    "fde",
-    "ways-of-working"
-   ],
-   "aliases": [
-    "FDE playbook",
-    "FDEOps",
-    "INIT-011",
-    "Forward Deployed Engineering"
-   ],
-   "sources": [
-    "2026-11-12-lab-evidence-pack",
-    "2026-11-26-copilot-weekly-review"
-   ],
-   "summary": "A proposed Forward Deployed Engineering (FDE) lifecycle, skills, roles and GitHub-based playbook (Markdown and YAML). Version two of the framework was reported nearing completion on 2026-11-19 to 25, with bid management as a practical pilot. The lab develops the engagement dimension collaboratively, not as a competing…",
-   "updated": "2026-12-17"
-  },
-  {
    "slug": "grade-nhs",
    "path": "wiki/projects/grade-nhs.md",
    "title": "GRADE (NHS)",
@@ -693,7 +771,29 @@
    "likelihood": null,
    "next_step": "Evidence-led validation: scripted technical tests, scoring and evidence checks",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "laison",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "serena",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-02",
@@ -870,7 +970,15 @@
    "likelihood": null,
    "next_step": "Load the baseline from Chris's export and agree ways of working",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "massimo-feliciello",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-27",
@@ -934,7 +1042,22 @@
    "likelihood": null,
    "next_step": "Confirm the published URL, enquiry route and approved case studies",
    "next_date": null,
-   "team": [],
+   "team": [
+    {
+     "person": "ridwan",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    },
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
    "milestones": [
     {
      "date": "2026-11-20",
@@ -1100,6 +1223,52 @@
    "updated": "2026-12-17"
   },
   {
+   "slug": "responsible-ai-skill",
+   "path": "wiki/projects/responsible-ai-skill.md",
+   "title": "Responsible AI skill",
+   "status": "active",
+   "stage": "design-build",
+   "client": null,
+   "lab_lead": null,
+   "start": null,
+   "end": null,
+   "likelihood": null,
+   "next_step": null,
+   "next_date": null,
+   "team": [
+    {
+     "person": "massimo-feliciello",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
+   "milestones": [],
+   "actions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Recorded as an active project (confirmed by Massimo, 2026-12-17)",
+     "source": "lead"
+    }
+   ],
+   "risks": [],
+   "tags": [
+    "internal",
+    "agentic",
+    "responsible-ai"
+   ],
+   "aliases": [
+    "Responsible AI"
+   ],
+   "sources": [
+    "2026-12-14-lab-activity-impact-review"
+   ],
+   "summary": "A Responsible AI skill, worked on by Massimo (Max) (Massimo, 2026-12-17). The Activity and Impact Review lists Responsible AI among the ways of working the lab has developed (reported). Scope and dates are not established. Related to agentic-engineering-skills.",
+   "updated": "2026-12-17"
+  },
+  {
    "slug": "ukpn-high-voltage-cabling",
    "path": "wiki/projects/ukpn-high-voltage-cabling.md",
    "title": "UKPN high-voltage cabling",
@@ -1138,9 +1307,155 @@
    ],
    "summary": "An opportunity on high-voltage electricity cabling across London, raised by an ET&U colleague after the Dig Routes demo (Chris's account). A \"quite lightweight\" meeting has been held; date, attendees and outcome not established. Chris sees a requirement similar to Dig Routes (his inference). \"They were exploring use o…",
    "updated": "2026-12-17"
+  },
+  {
+   "slug": "webdeck",
+   "path": "wiki/projects/webdeck.md",
+   "title": "WebDeck",
+   "status": "active",
+   "stage": "design-build",
+   "client": null,
+   "lab_lead": null,
+   "start": null,
+   "end": null,
+   "likelihood": null,
+   "next_step": null,
+   "next_date": null,
+   "team": [
+    {
+     "person": "laison",
+     "role": "",
+     "allocation": null,
+     "from": null,
+     "to": null
+    }
+   ],
+   "milestones": [],
+   "actions": [],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Status set to active: Laison is working on WebDeck (confirmed by Massimo, 2026-12-17)",
+     "source": "lead"
+    }
+   ],
+   "risks": [],
+   "tags": [
+    "internal",
+    "reusable-asset"
+   ],
+   "aliases": [
+    "Web Deck",
+    "HTML presentation tool"
+   ],
+   "sources": [
+    "2026-12-14-lab-activity-impact-review"
+   ],
+   "summary": "A lab-built HTML presentation tool. The Activity and Impact Review reports it in alpha testing, with productionisation requested (reported). Laison is working on it (Massimo, 2026-12-17).",
+   "updated": "2026-12-17"
   }
  ],
- "people": [],
+ "people": [
+  {
+   "slug": "alex",
+   "path": "wiki/people/alex.md",
+   "name": "Alex",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "chris",
+   "path": "wiki/people/chris.md",
+   "name": "Chris",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "dhruv",
+   "path": "wiki/people/dhruv.md",
+   "name": "Dhruv",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "laison",
+   "path": "wiki/people/laison.md",
+   "name": "Laison",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "massimo-feliciello",
+   "path": "wiki/people/massimo-feliciello.md",
+   "name": "Massimo Feliciello",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "matt",
+   "path": "wiki/people/matt.md",
+   "name": "Matt",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "mo",
+   "path": "wiki/people/mo.md",
+   "name": "Mo",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "ridwan",
+   "path": "wiki/people/ridwan.md",
+   "name": "Ridwan",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  },
+  {
+   "slug": "serena",
+   "path": "wiki/people/serena.md",
+   "name": "Serena",
+   "discipline": "",
+   "role": "",
+   "lab_status": "member",
+   "joined_lab": null,
+   "skills": [],
+   "updated": "2026-12-17"
+  }
+ ],
  "clients": [
   {
    "slug": "cadent",
@@ -1700,6 +2015,35 @@
  "log": [
   {
    "date": "2026-12-17",
+   "action": "update",
+   "subject": "lab team assignments, WebDeck and Responsible AI skill",
+   "by": "Massimo",
+   "pages": [
+    "chris",
+    "matt",
+    "mo",
+    "laison",
+    "serena",
+    "ridwan",
+    "dhruv",
+    "alex",
+    "massimo-feliciello",
+    "agentic-engineering-skills",
+    "fde-capability",
+    "cems",
+    "grade-nhs",
+    "agent-marketplace",
+    "lab-showcase-website",
+    "lab-second-brain",
+    "coral-reef-aqualink",
+    "cadent-regulatory-reporting",
+    "webdeck",
+    "responsible-ai-skill"
+   ],
+   "note": "added nine lab members (first names only, at Chris's request) and their project assignments as stated by Massimo; set Oct 2026 to Mar 2027 dates on agentic engineering and FDE, 1 Dec start on Cadent; created WebDeck and Responsible AI skill projects."
+  },
+  {
+   "date": "2026-12-17",
    "action": "ingest",
    "subject": "baseline from Chris's lab wiki export",
    "by": "Massimo",
@@ -1777,12 +2121,15 @@
   "2026-12-14-lab-activity-impact-review": "2026-12-17",
   "agent-marketplace": "2026-12-17",
   "agentic-engineering-skills": "2026-12-17",
+  "alex": "2026-12-17",
   "arc-bisca": "2026-12-17",
   "cadent": "2026-12-17",
   "cadent-regulatory-reporting": "2026-12-17",
   "cems": "2026-12-17",
+  "chris": "2026-12-17",
   "coral-reef-aqualink": "2026-12-17",
   "delivery-pathways-and-frameworks": "2026-12-17",
+  "dhruv": "2026-12-17",
   "dig-routes": "2026-12-17",
   "dig-routes-saas": "2026-12-17",
   "dwp": "2026-12-17",
@@ -1796,31 +2143,38 @@
   "lab-purpose-and-offers": "2026-12-17",
   "lab-second-brain": "2026-12-17",
   "lab-showcase-website": "2026-12-17",
+  "laison": "2026-12-17",
+  "massimo-feliciello": "2026-12-17",
+  "matt": "2026-12-17",
+  "mo": "2026-12-17",
   "national-gas": "2026-12-17",
   "national-gas-data-search": "2026-12-17",
   "nhs": "2026-12-17",
   "purina": "2026-12-17",
   "purina-opportunity": "2026-12-17",
+  "responsible-ai-skill": "2026-12-17",
   "reusable-lessons": "2026-12-17",
+  "ridwan": "2026-12-17",
+  "serena": "2026-12-17",
   "strategic-direction-2026": "2026-12-17",
   "uk-power-networks": "2026-12-17",
   "ukpn-high-voltage-cabling": "2026-12-17",
   "united-utilities": "2026-12-17",
-  "vercel": "2026-12-17"
+  "vercel": "2026-12-17",
+  "webdeck": "2026-12-17"
  },
  "warnings": [
   "wiki/projects/agent-marketplace.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/agentic-engineering-skills.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/cadent-regulatory-reporting.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/cems.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/coral-reef-aqualink.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/dig-routes.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/dwp-tell-us-once.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/fde-capability.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/grade-nhs.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/hmrc-ai-squad.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/lab-second-brain.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/lab-showcase-website.md: no start or end date, so it is missing from the roadmap"
+  "wiki/projects/lab-showcase-website.md: no start or end date, so it is missing from the roadmap",
+  "wiki/projects/responsible-ai-skill.md: no start or end date, so it is missing from the roadmap",
+  "wiki/projects/webdeck.md: no start or end date, so it is missing from the roadmap"
  ],
  "errors": []
 }

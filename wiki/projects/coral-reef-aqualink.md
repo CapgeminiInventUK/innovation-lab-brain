@@ -10,7 +10,17 @@ end:
 likelihood:
 next_step:
 next_date:
-team: []
+team:
+  - person: dhruv
+    role:
+    allocation:
+    from:
+    to:
+  - person: alex
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-02
     label: "Grant award and imagery ingestion reported (sprint review)"
@@ -34,7 +44,7 @@ Coral reef AI/ML work with the partner Aqualink, with Capgemini contributing AI/
 
 ## Team
 
-Not established.
+Dhruv and Alex are working on Coral Reef (Massimo, 2026-12-17).
 
 ## Actions
 

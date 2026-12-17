@@ -10,7 +10,12 @@ end:
 likelihood:
 next_step: "Load the baseline from Chris's export and agree ways of working"
 next_date:
-team: []
+team:
+  - person: massimo-feliciello
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-27
     label: "Concept announced by Chris"
@@ -36,7 +41,7 @@ A lab-specific second brain shared through Git, to capture lab knowledge, opport
 
 ## Team
 
-Chris and Massimo are the two lab leads who own the repository (AGENTS.md).
+Massimo (Max) is doing the second brain work (Massimo, 2026-12-17). Chris and Massimo both own the repository (AGENTS.md).
 
 ## Actions
 

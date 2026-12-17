@@ -10,7 +10,17 @@ end:
 likelihood:
 next_step: "Confirm the published URL, enquiry route and approved case studies"
 next_date:
-team: []
+team:
+  - person: ridwan
+    role:
+    allocation:
+    from:
+    to:
+  - person: chris
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-20
     label: "Lab Showcase Site meeting: positioning and architecture agreed"
@@ -36,7 +46,7 @@ A public-facing site for potential clients and internal stakeholders, leading wi
 
 ## Team
 
-Not established.
+Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 
 ## Actions
 

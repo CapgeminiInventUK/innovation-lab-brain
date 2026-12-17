@@ -5,13 +5,15 @@ status: qualifying
 stage: idea-qualification
 client: cadent
 lab_lead:
-start:
+start: 2026-12-01
 end:
 likelihood:
 next_step: "Confirm the outcome of the 30 Nov intro call and whether an IGNITE workshop is agreed"
 next_date:
 team: []
 milestones:
+  - date: 2026-12-01
+    label: "Qualification started (Massimo, 2026-12-17)"
   - date: 2026-11-30
     label: "Intro call: AI in Strat & Reg (12:00 to 12:30)"
 tags: [client, energy, regulatory]
@@ -47,6 +49,7 @@ A lab colleague was to attend the 30 Nov call in Chris's place, as Chris was una
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-01 | Qualification started; project start set to 1 December (from "start of December", confirmed by Massimo, 2026-12-17) | lead |
 
 ## Risks
 

@@ -5,12 +5,17 @@ status: active
 stage: design-build
 client:
 lab_lead:
-start:
-end:
+start: 2026-10-01
+end: 2027-03-31
 likelihood:
 next_step: "Test the Grill Me skill and validate the process on a real use case"
 next_date:
-team: []
+team:
+  - person: massimo-feliciello
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-02
     label: "Skills repository established (reported)"
@@ -34,7 +39,7 @@ A delivery skills repository with user-level and administration skills, establis
 
 ## Team
 
-Not established.
+Massimo (Max) runs this work from October 2026 to March 2027 (dates resolved from "started October 2026 ... through to March", Massimo 2026-12-17).
 
 ## Actions
 

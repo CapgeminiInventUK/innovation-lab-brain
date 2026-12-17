@@ -10,7 +10,12 @@ end:
 likelihood:
 next_step: "Initial login and analytics version, then testing"
 next_date:
-team: []
+team:
+  - person: laison
+    role:
+    allocation:
+    from:
+    to:
 milestones: []
 tags: [internal, reusable-asset, agentic]
 aliases: ["Agent Library", "INIT-009"]
@@ -32,7 +37,7 @@ A lab-built repository of agents. Login and analytics work resumed on 2026-11-23
 
 ## Team
 
-Not established. An engineer resumed the work (name not recorded).
+Laison is working on the Agent Library (Massimo, 2026-12-17). The 23 to 25 Nov report says an engineer resumed the work.
 
 ## Actions
 

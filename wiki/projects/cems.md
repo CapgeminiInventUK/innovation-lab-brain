@@ -10,7 +10,22 @@ end:
 likelihood:
 next_step: "Investigate integration needs and agree a limited pilot"
 next_date:
-team: []
+team:
+  - person: chris
+    role:
+    allocation:
+    from:
+    to:
+  - person: laison
+    role:
+    allocation:
+    from:
+    to:
+  - person: serena
+    role:
+    allocation:
+    from:
+    to:
 milestones:
   - date: 2026-11-02
     label: "Screens, features and data model mostly complete (reported)"
@@ -36,7 +51,7 @@ A lab-built engagement management application, hosted on Vercel. On 2026-11-24 i
 
 ## Team
 
-Not established. A follow-up with the application's builder was planned.
+Chris, Laison and Serena are working on CEMS (Massimo, 2026-12-17). A follow-up with the application's builder was planned.
 
 ## Actions
 
