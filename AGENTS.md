@@ -117,6 +117,17 @@ Wait for approval. Apply only what is approved. Corrections from the lead are fa
 
 The same flow applies to other sources (decks, emails, notes): replace "meeting page" with the page the source most informs. A source that informs several projects gets one meeting page, linked from each project.
 
+**Exception — the Lab Stand Up daily ingest.** Authorised by a lab lead, 2026-12-17.
+The daily "Lab Stand Up" meeting's Teams transcript is ingested automatically
+by the `lab-standup-ingest` skill (`.claude/skills/lab-standup-ingest/`) on a
+schedule, skipping the Step 2 checkpoint above. Its own gates (confidentiality/
+data filtering, a build-must-pass rule, and a notification on anything flagged)
+stand in for the lead's review, and it only ever touches pages the meeting itself
+names. This exception covers **only** this one recurring internal meeting; every
+other source — client calls, sprint reviews, 1:1s, decks, emails — still goes
+through the full Step 1–5 checkpoint above with a lead. A lead may withdraw this
+exception at any time by deleting this paragraph and the skill folder.
+
 ## 7. The log
 
 Append one entry to `wiki/log.md` for every change, newest at the bottom, in exactly this format:
@@ -149,6 +160,10 @@ Full guide: [CONTRIBUTING.md](CONTRIBUTING.md). The rules for agents:
 2. One logical change per commit. Commit messages: `<type>: <what changed>` (for example `ingest: 2026-12-10 kick-off with sponsor`). End with the co-author line your harness specifies.
 3. Before committing, run `git status` and check that nothing under `raw-sources/` is staged, and that no file contains a credential.
 4. Commit when a step is approved. Push and open a pull request **only when the lead asks**. Never merge a pull request, never force-push, never delete a remote branch, never rewrite history on `main`.
+   - **Exception:** a PR opened by the `lab-standup-ingest` scheduled skill may
+     auto-merge itself, but only when `dashboard/build.py` passed with no errors.
+     Nothing else auto-merges. A PR opened by `lab-wiki-weekly-prune` never
+     auto-merges, even if the build passes.
 5. Before pushing, rebase on the latest `main` (`git fetch origin && git rebase origin/main`), rerun the build, and fix conflicts as section 8 describes. If a conflict is in a wiki page, explain both sides to the lead and let them choose.
 
 ## 10. Queries and outputs
