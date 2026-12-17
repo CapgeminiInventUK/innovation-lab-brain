@@ -1,7 +1,7 @@
 ---
 type: person
 name: Mo
-discipline:
+discipline: Tech BA
 role:
 lab_status: member
 joined_lab:

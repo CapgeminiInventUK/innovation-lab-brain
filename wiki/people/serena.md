@@ -1,7 +1,7 @@
 ---
 type: person
 name: Serena
-discipline:
+discipline: Product
 role:
 lab_status: member
 joined_lab:

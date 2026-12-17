@@ -1,7 +1,7 @@
 ---
 type: person
 name: Alex
-discipline:
+discipline: Product
 role:
 lab_status: member
 joined_lab:

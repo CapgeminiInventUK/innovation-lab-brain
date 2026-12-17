@@ -1,7 +1,7 @@
 ---
 type: person
 name: Laison
-discipline:
+discipline: Engineering
 role:
 lab_status: member
 joined_lab:
