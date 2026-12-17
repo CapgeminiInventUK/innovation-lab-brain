@@ -117,12 +117,12 @@ Wait for approval. Apply only what is approved. Corrections from the lead are fa
 
 The same flow applies to other sources (decks, emails, notes): replace "meeting page" with the page the source most informs. A source that informs several projects gets one meeting page, linked from each project.
 
-**Exception — the Lab Stand Up daily recap.** Authorised by a lab lead, 2026-12-17.
-The daily "Lab Stand Up" meeting's AI facilitator recap is ingested automatically
+**Exception — the Lab Stand Up daily ingest.** Authorised by a lab lead, 2026-12-17.
+The daily "Lab Stand Up" meeting's Teams transcript is ingested automatically
 by the `lab-standup-ingest` skill (`.claude/skills/lab-standup-ingest/`) on a
 schedule, skipping the Step 2 checkpoint above. Its own gates (confidentiality/
 data filtering, a build-must-pass rule, and a notification on anything flagged)
-stand in for the lead's review, and it only ever touches pages the recap itself
+stand in for the lead's review, and it only ever touches pages the meeting itself
 names. This exception covers **only** this one recurring internal meeting; every
 other source — client calls, sprint reviews, 1:1s, decks, emails — still goes
 through the full Step 1–5 checkpoint above with a lead. A lead may withdraw this

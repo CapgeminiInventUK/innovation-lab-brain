@@ -1,7 +1,7 @@
 ---
 name: lab-standup-ingest
 owner: lab-leads
-version: "1.0"
+version: "1.1"
 last_reviewed: 2026-12-17
 scope: project
 ---
@@ -10,11 +10,18 @@ scope: project
 
 ## One job
 
-Ingest today's "Lab Stand Up" AI facilitator recap from Microsoft Teams and update
-`wiki/` with it, per AGENTS.md — **without** the lead checkpoint AGENTS.md section 6
-normally requires. This skill's gates (below) stand in for that checkpoint. It does
-nothing else: it does not ingest any other meeting, and it does not decide strategy,
-only transcribe and file what the recap already says.
+Ingest today's "Lab Stand Up" meeting from Microsoft Teams and update `wiki/` with
+it, per AGENTS.md — **without** the lead checkpoint AGENTS.md section 6 normally
+requires. This skill's gates (below) stand in for that checkpoint. It does nothing
+else: it does not ingest any other meeting, and it does not decide strategy, only
+transcribe and file what the meeting actually said.
+
+**Source: the Teams meeting transcript.** The AI facilitator's recap is *not* used:
+it is posted as a Loop file (`.loop`) in the organiser's OneDrive, which the
+Microsoft 365 connector cannot read (checked 2026-12-17: `read_resource` refuses
+`.loop` as text and as a raw file). The transcript is readable, complete, and is the
+primary record of the meeting, so it is treated as the **Fact** source (lead
+decision, 2026-12-17). The skill writes its own structured summary from it.
 
 This is an explicit, scoped exception to AGENTS.md section 6, authorised by a lab
 lead on 2026-12-17. See the "AGENTS.md exception" note at the end of this file —
@@ -22,8 +29,9 @@ keep that note in sync with AGENTS.md itself.
 
 ## When this runs
 
-Triggered by a daily scheduled task, shortly after the stand-up ends (facilitator
-recap typically posts ~10:57 for a 10:30 meeting). Can also be run manually for a
+Triggered by a daily scheduled task, shortly after the stand-up ends (the transcript
+is normally available within minutes of the meeting ending, ~11:05 for a 10:30
+meeting). Can also be run manually for a
 backfill, e.g. "run lab-standup-ingest for 2026-12-16".
 
 **Never use this skill for:** any other meeting (client calls, sprint reviews, 1:1s,
@@ -38,28 +46,48 @@ recurring nature and are not a substitute for lead review on client-facing mater
   `outlook_calendar_search` on the series, organiser rosie.kelly@capgemini.com).
 - If no occurrence exists today (cancelled, holiday), stop silently. No notification —
   an absent meeting is not a failure.
-- Read the meeting chat (`teams_list_chats` / `chat_message_search`) for the message
-  from `Facilitator@teams.microsoft.com` ("Everyone—that's a wrap...").
-- If no facilitator recap exists 90 minutes after the meeting's scheduled end, send
-  a push notification ("today's stand-up has no AI facilitator recap yet — check
-  whether notes were taken manually") and stop. Do not fall back to the raw
-  transcript to reconstruct a recap — that is a materially bigger inference step
-  than this skill is scoped for.
+- `read_resource` the event (URI from the search result) and take its
+  `meetingTranscriptUrl` field. Read that URI verbatim with `read_resource` and
+  `brief: true`. For a recurring series it returns the most recent transcripts:
+  use the one whose `createdDateTime` falls on today's occurrence (the response
+  lists transcripts with their dates; ignore the series-level `startDateTime`,
+  which is not the occurrence date). Scope with `?start=…&end=…` if needed.
+- If no transcript exists 90 minutes after the meeting's scheduled end (transcription
+  off, or not started), send a push notification ("today's stand-up has no transcript
+  — check whether notes were taken manually") and stop. Do not substitute the
+  facilitator recap Loop file (unreadable) or chat fragments.
+- Do not read the facilitator's chat messages: they are links to the unreadable Loop
+  file and carry no content.
 
-### 2. Parse the recap
-Extract its four standard sections as structured data:
-- **Decisions** (list, each usually "Name: action")
-- **Open question(s)**
-- **Meeting notes** (sub-headed by topic, each a list of attributed statements)
-- **Follow-up tasks** (task / assigned to / due date / bucket table)
+### 2. Summarise the transcript
+Produce the same four sections as structured data, from the transcript only:
+- **Decisions** (each "Name: action"; only what was actually agreed)
+- **Open question(s)** (raised and left unresolved)
+- **Meeting notes** (sub-headed by topic, each a list of attributed statements —
+  work content only; drop greetings, banter and tangents)
+- **Follow-up tasks** (task / assigned to / due date / bucket; owner and due date
+  only if stated in the meeting — otherwise `not established`)
 
-Do not parse the **Agenda** checklist section — it is forward-looking planning, not
-something to file.
+Rules for summarising:
+- Attribute by the speaker name in the transcript. Transcription is imperfect: if a
+  name, product or number looks garbled (e.g. a term that makes no sense in context),
+  do not guess — write it as heard with `(transcript unclear)` or leave it out.
+- Resolve relative dates against the meeting date, per AGENTS.md section 5.4.
+- Keep it succinct: record decisions, actions, owners, dates, risks and updates, not
+  a retelling. Quotes at most one sentence (AGENTS.md section 3.2).
+- Labelling: a statement of something decided or done, as stated in the transcript,
+  is a **Fact**; a suggestion is **Proposed**; something said about a third party or
+  an expectation is **Reported**. Same rules as any manual ingest of a transcript.
+- The meeting page's `source:` is `teams-meeting-transcript`; the transcript text
+  itself is not saved to the repo.
 
 ### 3. Confidentiality / data gate — apply to every line, before any write
 Run every extracted statement through `references/confidentiality-gate.md`. This
 step is the lead-review stand-in; it is not optional and not summarisable — walk
-every bullet.
+every bullet. The transcript is unfiltered (it includes personal chat, staffing
+remarks and commercial talk that a recap would have dropped), so the gate matters
+more here: apply it to the transcript while summarising, and again to the finished
+summary before any write.
 
 Each statement resolves to one of:
 - **Write** — a normal work fact (decision, action, project/technical update).
@@ -92,8 +120,8 @@ For each decision/action/note, search `wiki/index.md` and `dashboard/brain.json`
 
 ### 5. Write
 - Always create today's meeting page (`wiki/meetings/YYYY-MM-DD-lab-standup.md`),
-  type `meeting`, `source: teams-ai-facilitator-recap` (not a raw-sources path —
-  there is no saved transcript for this flow), `ingested_by: lab-standup-ingest
+  type `meeting`, `source: teams-meeting-transcript` (not a raw-sources path —
+  the transcript is read live from Teams and not saved for this flow), `ingested_by: lab-standup-ingest
   (automated)`.
 - Apply the matched updates to project/person/client pages.
 - Append `wiki/log.md`: `## [YYYY-MM-DD] ingest | Lab Stand Up | by automation`,
@@ -135,7 +163,7 @@ run it here.
 ### 9. Notification discipline
 Push notification (not email — a daily email for a non-event trains the lead to
 ignore it) fires **only** when: the build failed, the digest is non-empty, or no
-recap existed 90 minutes post-meeting. A clean day produces no notification at all.
+transcript existed 90 minutes post-meeting. A clean day produces no notification at all.
 Never send a "ran successfully, nothing to report" ping.
 
 ## AGENTS.md exception this skill relies on
@@ -148,22 +176,25 @@ is still in sync before relying on this file alone.
 
 ## Self-check before declaring a run done
 
-- [ ] Did I check every recap line against the confidentiality gate, not just skim
-      for obvious ones?
+- [ ] Did I check every summary line against the confidentiality gate, not just skim
+      for obvious ones — and did personal chat or staffing remarks stay out?
 - [ ] Did I run `dashboard/build.py` and actually read its output, not assume it
       passed?
 - [ ] Is every digest line specific enough that the lead can act on it without
-      re-reading the recap themselves?
-- [ ] Did I avoid inventing an owner, date, or decision the recap didn't state?
+      re-reading the transcript themselves?
+- [ ] Did I avoid inventing an owner, date, or decision the transcript didn't state,
+      and flag garbled transcription instead of guessing?
 
 ## Anti-patterns (never do these)
 
 - Never treat silence on a line as "probably fine" — an unclassified statement is a
   **skip**, not a write.
+- Never write a line you could only support by guessing at a mis-transcribed word.
 - Never write a commercial figure "because it's only a rough number."
 - Never resolve an EU-data/regulated-data mention as fact because "it's probably
   nothing" — it is always `Reported` + DPO flag, every time it appears.
 - Never auto-merge if `dashboard/build.py` errored, regardless of how minor the
   edit looks.
-- Never fall back to the raw transcript when the facilitator recap is missing —
-  stop and notify instead.
+- Never copy transcript passages into the wiki beyond a one-sentence quote, and never
+  commit the transcript.
+- Never use this transcript flow for any other meeting.
