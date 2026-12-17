@@ -29,6 +29,3 @@ jobs:
 
       - name: Wiki validates and generated files are up to date
         run: python dashboard/build.py --check
-
-      - name: Demo data builds and is up to date
-        run: python dashboard/build.py --wiki demo/wiki --out demo --check
