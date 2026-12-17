@@ -1,0 +1,34 @@
+# Raw sources stay on the lead's laptop. Only the README and folder markers are shared.
+raw-sources/**
+!raw-sources/
+!raw-sources/README.md
+!raw-sources/meetings/
+!raw-sources/meetings/.gitkeep
+
+# Never store people-management records here (performance reviews etc.)
+reviewees/
+
+# Obsidian personal interface state (app.json and templates.json are shared)
+wiki/.obsidian/*
+!wiki/.obsidian/app.json
+!wiki/.obsidian/templates.json
+wiki/.trash/
+
+# Local agent and editor settings
+.claude/settings.local.json
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets, just in case
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEMO · AI &amp; Innovation Lab · Second brain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans:wght@100..400&display=swap">
+  <link rel="stylesheet" href="../dashboard/styles.css">
+  <style>.demo-banner{background:var(--cap-blue);color:var(--g1);padding:8px 32px;font-size:13px;font-weight:400}</style>
+</head>
+<body>
+  <div class="demo-banner">Demo data: every person, client, project and meeting here is fictional. The real dashboard is <a href="../index.html" style="color:inherit;text-decoration:underline">index.html</a>.</div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brandline">
+        <div class="title-block">
+          <span class="prompt">DF AI &amp; Innovation Lab</span>
+          <h1>Lab second brain</h1>
+          <div class="sub" id="asof"></div>
+        </div>
+        <div class="top-actions">
+          <input id="search" class="search" type="search" placeholder="Search projects, people, meetings" autocomplete="off">
+          <button id="theme" class="icon-btn" title="Switch light or dark theme">Light theme</button>
+        </div>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+    </div>
+  </header>
+  <main id="view"></main>
+  <footer class="foot" id="foot"></footer>
+  <div id="drawer-root"></div>
+
+  <script src="data.js"></script>
+  <script src="../dashboard/app.js"></script>
+</body>
+</html>
