@@ -182,7 +182,7 @@ window.BRAIN = {
    "start": "2026-11-20",
    "end": null,
    "likelihood": null,
-   "next_step": "Confirm the published URL, enquiry route and approved case studies",
+   "next_step": "Share first-pass site at the Digital Factory call; style lab assets page; connect enquiry form to Microsoft Forms",
    "next_date": null,
    "team": [
     {
@@ -263,7 +263,8 @@ window.BRAIN = {
     "INIT-015"
    ],
    "sources": [
-    "2026-11-26-copilot-weekly-review"
+    "2026-11-26-copilot-weekly-review",
+    "2026-12-17-lab-standup"
    ],
    "summary": "A public-facing site for potential clients and internal stakeholders, leading with what the lab does, its value and examples of work. Setup was reported complete on 2026-11-24 with an intention to publish on 2026-11-25; publication is not independently confirmed.",
    "updated": "2026-12-17"
@@ -361,7 +362,7 @@ window.BRAIN = {
    "start": null,
    "end": "2027-02-28",
    "likelihood": null,
-   "next_step": "Initial login and analytics version, then testing",
+   "next_step": "Profiling and role-based access control, then claim existing agents, usage analytics and an approval route",
    "next_date": null,
    "team": [
     {
@@ -374,6 +375,20 @@ window.BRAIN = {
    ],
    "milestones": [],
    "actions": [
+    {
+     "action": "Finish profiling and role-based access control, then claim existing agents by email",
+     "owner": "Laison",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-12-17-lab-standup]]"
+    },
+    {
+     "action": "Spec the waiting-room approval process and review with its proposer",
+     "owner": "Rosie",
+     "due": "2026-12-17 (from \"today\", meeting 2026-12-17)",
+     "status": "open",
+     "source": "[[2026-12-17-lab-standup]]"
+    },
     {
      "action": "Develop centralised sign-on and analytics (ACT-008); target before Christmas",
      "owner": "Chris (named in report, with an engineer)",
@@ -390,6 +405,11 @@ window.BRAIN = {
     }
    ],
    "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Login moved to in review; sign-in and roles reused from AI Fluency. Proposed: approval by simple submission with a Teams workflow",
+     "source": "[[2026-12-17-lab-standup]]"
+    },
     {
      "date": "2026-12-17",
      "decision": "Confirmed in flight (active); end date set to 2027-02-28 (from \"end of February\", Massimo 2026-12-17)",
@@ -417,7 +437,8 @@ window.BRAIN = {
    "sources": [
     "2026-11-12-lab-evidence-pack",
     "2026-11-26-copilot-weekly-review",
-    "2026-12-14-lab-activity-impact-review"
+    "2026-12-14-lab-activity-impact-review",
+    "2026-12-17-lab-standup"
    ],
    "summary": "A lab-built repository of agents. Login and analytics work resumed on 2026-11-23 to 25, including a reusable organisational authentication pattern for internal lab applications, with an initial version targeted before Christmas (reported). The Activity and Impact Review reports a BT-wide trial. \"Agent Library\" and \"Ag…",
    "updated": "2026-12-17"
@@ -1141,6 +1162,13 @@ window.BRAIN = {
    ],
    "actions": [
     {
+     "action": "Set up pull-through of the GitHub issues board into the brain",
+     "owner": "Massimo",
+     "due": "2026-12-18 (from \"today or tomorrow\", meeting 2026-12-17)",
+     "status": "open",
+     "source": "[[2026-12-17-lab-standup]]"
+    },
+    {
      "action": "Define what the second brain includes and its structure, then use it as the lab's centre of operations (ACT-026)",
      "owner": "Chris",
      "due": "not established",
@@ -1179,7 +1207,8 @@ window.BRAIN = {
     "innovation-lab-brain"
    ],
    "sources": [
-    "2026-11-27-lab-second-brain-announcement"
+    "2026-11-27-lab-second-brain-announcement",
+    "2026-12-17-lab-standup"
    ],
    "summary": "A lab-specific second brain shared through Git, to capture lab knowledge, opportunities, wins and KPI performance and act as the lab's \"centre of operations\". It followed Chris's Second Brain presentation to the AI Drop-in clinic, and a senior colleague asked for it to be explored at scale as an initiative-focused cor…",
    "updated": "2026-12-17"
@@ -1586,6 +1615,116 @@ window.BRAIN = {
   }
  ],
  "meetings": [
+  {
+   "slug": "2026-12-17-lab-standup",
+   "path": "wiki/meetings/2026-12-17-lab-standup.md",
+   "title": "Lab Stand Up, 2026-12-17",
+   "date": "2026-12-17",
+   "attendees": [
+    {
+     "slug": "massimo-feliciello",
+     "name": "Massimo Feliciello"
+    },
+    {
+     "slug": "laison",
+     "name": "Laison"
+    },
+    {
+     "slug": "chris",
+     "name": "Chris"
+    },
+    {
+     "slug": "ridwan",
+     "name": "Ridwan"
+    }
+   ],
+   "projects": [
+    "agent-marketplace",
+    "lab-showcase-website",
+    "lab-second-brain"
+   ],
+   "source": "teams-meeting-transcript",
+   "ingested_by": "lab-standup-ingest (automated)",
+   "summary": "**Agent Library (Laison)** - Login screen moved to \"in review\", effectively done; final security checks run with an agent-based security review that suggested fixes, which were applied. - Sign-in reuses the AI Fluency credentials, with Google, Apple, Microsoft and local sign-in as in AI Fluency. Users without an accou…",
+   "actions": [
+    {
+     "action": "Finish profiling and role-based access control; then claim existing agents by email",
+     "owner": "Laison",
+     "due": "not established",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Send the waiting-room (approval process) spec to the person who proposed the idea (\"Donald\", transcript unclear) for review, then to Laison; include the four roles",
+     "owner": "Rosie",
+     "due": "2026-12-17 (from \"today\")",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Post an end-of-day status update, with everything committed and pushed",
+     "owner": "Laison",
+     "due": "2026-12-17 (from \"end of the day\")",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Send brand guidelines to Chris",
+     "owner": "Ridwan",
+     "due": "not established",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Start customer-management admin pieces",
+     "owner": "Ridwan",
+     "due": "week of 2026-12-14 (from \"this week\")",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Show first-pass site styling and share the site at the Digital Factory call",
+     "owner": "Chris",
+     "due": "2026-12-17 (from \"later\")",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Style the lab assets page",
+     "owner": "Chris",
+     "due": "not established",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Set up pull-through of the GitHub issues board into the brain",
+     "owner": "Massimo",
+     "due": "2026-12-18 (from \"today or tomorrow\", meeting 2026-12-17)",
+     "status": "open",
+     "source": "this meeting"
+    },
+    {
+     "action": "Add a succinct three-line-summary format to project instructions for AI-written issues",
+     "owner": "not established",
+     "due": "not established",
+     "status": "open",
+     "source": "this meeting"
+    }
+   ],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Agent Library login screen moved to in review (done pending final checks)",
+     "source": "this meeting"
+    },
+    {
+     "date": "2026-12-17",
+     "decision": "Agent Library reuses AI Fluency sign-in and roles",
+     "source": "this meeting"
+    }
+   ],
+   "updated": "2026-12-17"
+  },
   {
    "slug": "2026-12-14-lab-activity-impact-review",
    "path": "wiki/meetings/2026-12-14-lab-activity-impact-review.md",
@@ -2078,6 +2217,19 @@ window.BRAIN = {
  "log": [
   {
    "date": "2026-12-17",
+   "action": "ingest",
+   "subject": "Lab Stand Up",
+   "by": "automation",
+   "pages": [
+    "2026-12-17-lab-standup",
+    "agent-marketplace",
+    "lab-showcase-website",
+    "lab-second-brain"
+   ],
+   "note": "automated ingest from the Teams transcript; Agent Library login and roadmap, lab site collateral, issues-board and succinct-ticket proposal; personal and staffing remarks left out."
+  },
+  {
+   "date": "2026-12-17",
    "action": "update",
    "subject": "lab website start date",
    "by": "Massimo",
@@ -2212,6 +2364,7 @@ window.BRAIN = {
   "2026-12-04-ai-steerco-recap": "2026-12-17",
   "2026-12-07-hmrc-ai-squad-update": "2026-12-17",
   "2026-12-14-lab-activity-impact-review": "2026-12-17",
+  "2026-12-17-lab-standup": "2026-12-17",
   "agent-marketplace": "2026-12-17",
   "agentic-engineering-skills": "2026-12-17",
   "alex": "2026-12-17",
@@ -2261,7 +2414,8 @@ window.BRAIN = {
   "wiki/projects/dwp-tell-us-once.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/hmrc-ai-squad.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/responsible-ai-skill.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/webdeck.md: no start or end date, so it is missing from the roadmap"
+  "wiki/projects/webdeck.md: no start or end date, so it is missing from the roadmap",
+  "wiki/meetings/2026-12-17-lab-standup.md: source 'teams-meeting-transcript' should be a path under raw-sources/"
  ],
  "errors": []
 };

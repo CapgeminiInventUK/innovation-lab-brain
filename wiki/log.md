@@ -27,3 +27,7 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 ## [2026-12-17] update | lab website start date | by Massimo
 - Pages: [[lab-showcase-website]], [[ridwan]]
 - Note: set start to 2026-11-20 (Lab Showcase Site meeting) so the dashboard shows Ridwan as engaged on the website; end date not established.
+
+## [2026-12-17] ingest | Lab Stand Up | by automation
+- Pages: [[2026-12-17-lab-standup]], [[agent-marketplace]], [[lab-showcase-website]], [[lab-second-brain]]
+- Note: automated ingest from the Teams transcript; Agent Library login and roadmap, lab site collateral, issues-board and succinct-ticket proposal; personal and staffing remarks left out.
