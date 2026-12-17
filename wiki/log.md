@@ -31,3 +31,7 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 ## [2026-12-17] ingest | Lab Stand Up | by automation
 - Pages: [[2026-12-17-lab-standup]], [[agent-marketplace]], [[lab-showcase-website]], [[lab-second-brain]]
 - Note: automated ingest from the Teams transcript; Agent Library login and roadmap, lab site collateral, issues-board and succinct-ticket proposal; personal and staffing remarks left out.
+
+## [2026-12-17] update | agentic-access article and lab MCP server actions | by Massimo
+- Pages: [[lab-showcase-website]]
+- Note: added two actions for Chris and Massimo due 2027-01-31 (from "end of January"): a thought leadership piece on building applications for agentic use, and a lab MCP server; source is the lead's pasted note, original author not established.

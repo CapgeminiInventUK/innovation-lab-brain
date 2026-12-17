@@ -57,6 +57,8 @@ Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 | Publish the lab website (ACT-009) | not established (the builder) | 2026-11-25 | open | [[2026-11-26-copilot-weekly-review]] |
 | Provide case studies, an enquiry form or link and optional lab email (ACT-010) | Chris (named in report, with two colleagues) | not established | open | [[2026-11-26-copilot-weekly-review]] |
 | Present the website build method at an AI & Digital Factory call after launch (ACT-018) | Chris (named in report, with a colleague) | not established | open | [[2026-11-26-copilot-weekly-review]] |
+| Thought leadership article: building your application for agentic use (agents already pointed at government forms; the lab should have a view on what it takes) | Chris, Massimo | 2027-01-31 (from "end of January", set 2026-12-17) | open | lead note, 2026-12-17 |
+| Build a lab MCP server (none exists), so a Copilot agent can interact with the website and services; extend later with IGNITE, agentic SDLC and Forward Deployed Innovation content | Chris, Massimo | 2027-01-31 (from "end of January", set 2026-12-17) | open | lead note, 2026-12-17 |
 
 ## Decisions
 
@@ -84,6 +86,7 @@ Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 - Is the site live, and at what address?
 - Who approves the anonymised case studies? Apply the National Gas attribution restriction.
 - **Proposed, outside the agreed architecture:** a database service feeding case-study content.
+- **Proposed:** the MCP server may be its own project once scoped; where it is hosted and what it exposes first are not established.
 - Is this the same item as INIT-012 "Lab showcase platform"? Not established.
 
 ## Sources

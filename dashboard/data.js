@@ -231,6 +231,20 @@ window.BRAIN = {
      "due": "not established",
      "status": "open",
      "source": "[[2026-11-26-copilot-weekly-review]]"
+    },
+    {
+     "action": "Thought leadership article: building your application for agentic use (agents already pointed at government forms; the lab should have a view on what it takes)",
+     "owner": "Chris, Massimo",
+     "due": "2027-01-31 (from \"end of January\", set 2026-12-17)",
+     "status": "open",
+     "source": "lead note, 2026-12-17"
+    },
+    {
+     "action": "Build a lab MCP server (none exists), so a Copilot agent can interact with the website and services; extend later with IGNITE, agentic SDLC and Forward Deployed Innovation content",
+     "owner": "Chris, Massimo",
+     "due": "2027-01-31 (from \"end of January\", set 2026-12-17)",
+     "status": "open",
+     "source": "lead note, 2026-12-17"
     }
    ],
    "decisions": [
@@ -2215,6 +2229,16 @@ window.BRAIN = {
   }
  ],
  "log": [
+  {
+   "date": "2026-12-17",
+   "action": "update",
+   "subject": "agentic-access article and lab MCP server actions",
+   "by": "Massimo",
+   "pages": [
+    "lab-showcase-website"
+   ],
+   "note": "added two actions for Chris and Massimo due 2027-01-31 (from \"end of January\"): a thought leadership piece on building applications for agentic use, and a lab MCP server; source is the lead's pasted note, original author not established."
+  },
   {
    "date": "2026-12-17",
    "action": "ingest",
