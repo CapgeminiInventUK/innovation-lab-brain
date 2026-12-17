@@ -8,7 +8,7 @@ lab_lead:
 start: 2026-11-20
 end:
 likelihood:
-next_step: "Confirm the published URL, enquiry route and approved case studies"
+next_step: "Share first-pass site at the Digital Factory call; style lab assets page; connect enquiry form to Microsoft Forms"
 next_date:
 team:
   - person: ridwan
@@ -28,7 +28,7 @@ milestones:
     label: "Intended publication date (not confirmed)"
 tags: [internal, visibility]
 aliases: ["Lab Showcase Site", "INIT-015"]
-sources: [2026-11-26-copilot-weekly-review]
+sources: [2026-11-26-copilot-weekly-review, 2026-12-17-lab-standup]
 updated: 2026-12-17
 ---
 
@@ -37,6 +37,8 @@ updated: 2026-12-17
 ## Summary
 
 A public-facing site for potential clients and internal stakeholders, leading with what the lab does, its value and examples of work. Setup was reported complete on 2026-11-24 with an intention to publish on 2026-11-25; publication is not independently confirmed.
+
+Update 2026-12-17: first-pass styling done with gradients and a short story per case study; a set of 13 downloadable case studies and an upgraded IGNITE deck are ready for a lab assets page; the contact form currently opens a pre-filled email, with a Microsoft Forms funnel still wanted; Chris plans to show the site at the Digital Factory call the same day ([[2026-12-17-lab-standup]]).
 
 ## Scope and approach
 
@@ -63,6 +65,14 @@ Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 | 2026-12-17 | Start date set to 2026-11-20, the Lab Showcase Site meeting where positioning and architecture were agreed, so Ridwan and Chris show as engaged; end not established | [[2026-11-26-copilot-weekly-review]] |
 | 2026-11-20 | Architecture: private Capgemini GitHub repository connected to Vercel, static site (reported agreement) | [[2026-11-26-copilot-weekly-review]] |
 
+## Actions (stand-up, 2026-12-17)
+
+| Action | Owner | Due | Status | Source |
+| --- | --- | --- | --- | --- |
+| Send brand guidelines (markdown) to Chris | Ridwan | not established | open | [[2026-12-17-lab-standup]] |
+| Style the lab assets page | Chris | not established | open | [[2026-12-17-lab-standup]] |
+| Share the site at the Digital Factory call | Chris | 2026-12-17 (from "later") | open | [[2026-12-17-lab-standup]] |
+
 ## Risks
 
 | Risk | Impact | Owner | Mitigation | Status |
@@ -79,3 +89,4 @@ Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 ## Sources
 
 - [[2026-11-26-copilot-weekly-review]]
+- [[2026-12-17-lab-standup]]

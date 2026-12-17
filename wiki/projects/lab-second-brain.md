@@ -23,7 +23,7 @@ milestones:
     label: "Baseline loaded from Chris's lab wiki export"
 tags: [internal, ways-of-working]
 aliases: ["INIT-017", "Corporate memory pilot", "innovation-lab-brain"]
-sources: [2026-11-27-lab-second-brain-announcement]
+sources: [2026-11-27-lab-second-brain-announcement, 2026-12-17-lab-standup]
 updated: 2026-12-17
 ---
 
@@ -47,6 +47,7 @@ Massimo (Max) is doing the second brain work (Massimo, 2026-12-17). Chris and Ma
 
 | Action | Owner | Due | Status | Source |
 | --- | --- | --- | --- | --- |
+| Set up pull-through of the GitHub issues board into the brain | Massimo | 2026-12-18 (from "today or tomorrow", meeting 2026-12-17) | open | [[2026-12-17-lab-standup]] |
 | Define what the second brain includes and its structure, then use it as the lab's centre of operations (ACT-026) | Chris | not established | done | [[2026-11-27-lab-second-brain-announcement]] |
 
 ## Decisions
@@ -64,6 +65,7 @@ Massimo (Max) is doing the second brain work (Massimo, 2026-12-17). Chris and Ma
 
 ## Open questions
 
+- **Proposed (Chris, [[2026-12-17-lab-standup]]):** AI-generated tickets and documents should be as succinct as possible, with a three-line summary at the top. Massimo: probably for the new year. Not agreed.
 - ACT-026 marked done because the structure is now defined in this repository (Inferred; a lead should confirm).
 - What does the corporate memory pilot involve beyond the lab, and who sponsors it? Not established.
 - Pilot timeline and success measure. Not established.
@@ -71,3 +73,4 @@ Massimo (Max) is doing the second brain work (Massimo, 2026-12-17). Chris and Ma
 ## Sources
 
 - [[2026-11-27-lab-second-brain-announcement]]
+- [[2026-12-17-lab-standup]]
