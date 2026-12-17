@@ -171,6 +171,103 @@
    "updated": "2026-12-17"
   },
   {
+   "slug": "lab-showcase-website",
+   "path": "wiki/projects/lab-showcase-website.md",
+   "title": "Lab showcase website",
+   "status": "active",
+   "stage": "design-build",
+   "client": null,
+   "lab_lead": null,
+   "start": "2026-11-20",
+   "end": null,
+   "likelihood": null,
+   "next_step": "Confirm the published URL, enquiry route and approved case studies",
+   "next_date": null,
+   "team": [
+    {
+     "person": "ridwan",
+     "role": "",
+     "allocation": null,
+     "from": "2026-11-20",
+     "to": null
+    },
+    {
+     "person": "chris",
+     "role": "",
+     "allocation": null,
+     "from": "2026-11-20",
+     "to": null
+    }
+   ],
+   "milestones": [
+    {
+     "date": "2026-11-20",
+     "label": "Lab Showcase Site meeting: positioning and architecture agreed"
+    },
+    {
+     "date": "2026-11-25",
+     "label": "Intended publication date (not confirmed)"
+    }
+   ],
+   "actions": [
+    {
+     "action": "Publish the lab website (ACT-009)",
+     "owner": "not established (the builder)",
+     "due": "2026-11-25",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    },
+    {
+     "action": "Provide case studies, an enquiry form or link and optional lab email (ACT-010)",
+     "owner": "Chris (named in report, with two colleagues)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    },
+    {
+     "action": "Present the website build method at an AI & Digital Factory call after launch (ACT-018)",
+     "owner": "Chris (named in report, with a colleague)",
+     "due": "not established",
+     "status": "open",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    }
+   ],
+   "decisions": [
+    {
+     "date": "2026-12-17",
+     "decision": "Start date set to 2026-11-20, the Lab Showcase Site meeting where positioning and architecture were agreed, so Ridwan and Chris show as engaged; end not established",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    },
+    {
+     "date": "2026-11-20",
+     "decision": "Architecture: private Capgemini GitHub repository connected to Vercel, static site (reported agreement)",
+     "source": "[[2026-11-26-copilot-weekly-review]]"
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Depends on approved, anonymised case studies and a content workflow (RISK-013)",
+     "impact": "launch content",
+     "owner": "not established",
+     "mitigation": "not established",
+     "status": "open"
+    }
+   ],
+   "tags": [
+    "internal",
+    "visibility"
+   ],
+   "aliases": [
+    "Lab Showcase Site",
+    "INIT-015"
+   ],
+   "sources": [
+    "2026-11-26-copilot-weekly-review"
+   ],
+   "summary": "A public-facing site for potential clients and internal stakeholders, leading with what the lab does, its value and examples of work. Setup was reported complete on 2026-11-24 with an intention to publish on 2026-11-25; publication is not independently confirmed.",
+   "updated": "2026-12-17"
+  },
+  {
    "slug": "cadent-regulatory-reporting",
    "path": "wiki/projects/cadent-regulatory-reporting.md",
    "title": "Cadent regulatory reporting (RRP)",
@@ -1087,98 +1184,6 @@
    "updated": "2026-12-17"
   },
   {
-   "slug": "lab-showcase-website",
-   "path": "wiki/projects/lab-showcase-website.md",
-   "title": "Lab showcase website",
-   "status": "active",
-   "stage": "design-build",
-   "client": null,
-   "lab_lead": null,
-   "start": null,
-   "end": null,
-   "likelihood": null,
-   "next_step": "Confirm the published URL, enquiry route and approved case studies",
-   "next_date": null,
-   "team": [
-    {
-     "person": "ridwan",
-     "role": "",
-     "allocation": null,
-     "from": null,
-     "to": null
-    },
-    {
-     "person": "chris",
-     "role": "",
-     "allocation": null,
-     "from": null,
-     "to": null
-    }
-   ],
-   "milestones": [
-    {
-     "date": "2026-11-20",
-     "label": "Lab Showcase Site meeting: positioning and architecture agreed"
-    },
-    {
-     "date": "2026-11-25",
-     "label": "Intended publication date (not confirmed)"
-    }
-   ],
-   "actions": [
-    {
-     "action": "Publish the lab website (ACT-009)",
-     "owner": "not established (the builder)",
-     "due": "2026-11-25",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    },
-    {
-     "action": "Provide case studies, an enquiry form or link and optional lab email (ACT-010)",
-     "owner": "Chris (named in report, with two colleagues)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    },
-    {
-     "action": "Present the website build method at an AI & Digital Factory call after launch (ACT-018)",
-     "owner": "Chris (named in report, with a colleague)",
-     "due": "not established",
-     "status": "open",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    }
-   ],
-   "decisions": [
-    {
-     "date": "2026-11-20",
-     "decision": "Architecture: private Capgemini GitHub repository connected to Vercel, static site (reported agreement)",
-     "source": "[[2026-11-26-copilot-weekly-review]]"
-    }
-   ],
-   "risks": [
-    {
-     "risk": "Depends on approved, anonymised case studies and a content workflow (RISK-013)",
-     "impact": "launch content",
-     "owner": "not established",
-     "mitigation": "not established",
-     "status": "open"
-    }
-   ],
-   "tags": [
-    "internal",
-    "visibility"
-   ],
-   "aliases": [
-    "Lab Showcase Site",
-    "INIT-015"
-   ],
-   "sources": [
-    "2026-11-26-copilot-weekly-review"
-   ],
-   "summary": "A public-facing site for potential clients and internal stakeholders, leading with what the lab does, its value and examples of work. Setup was reported complete on 2026-11-24 with an intention to publish on 2026-11-25; publication is not independently confirmed.",
-   "updated": "2026-12-17"
-  },
-  {
    "slug": "national-gas-data-search",
    "path": "wiki/projects/national-gas-data-search.md",
    "title": "National Gas Data Search",
@@ -2073,6 +2078,17 @@
   {
    "date": "2026-12-17",
    "action": "update",
+   "subject": "lab website start date",
+   "by": "Massimo",
+   "pages": [
+    "lab-showcase-website",
+    "ridwan"
+   ],
+   "note": "set start to 2026-11-20 (Lab Showcase Site meeting) so the dashboard shows Ridwan as engaged on the website; end date not established."
+  },
+  {
+   "date": "2026-12-17",
+   "action": "update",
    "subject": "in-flight end dates, HMRC and Cadent teams",
    "by": "Massimo",
    "pages": [
@@ -2243,7 +2259,6 @@
   "wiki/projects/dig-routes.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/dwp-tell-us-once.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/hmrc-ai-squad.md: no start or end date, so it is missing from the roadmap",
-  "wiki/projects/lab-showcase-website.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/responsible-ai-skill.md: no start or end date, so it is missing from the roadmap",
   "wiki/projects/webdeck.md: no start or end date, so it is missing from the roadmap"
  ],

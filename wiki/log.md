@@ -23,3 +23,7 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 ## [2026-12-17] update | in-flight end dates, HMRC and Cadent teams | by Massimo
 - Pages: [[agent-marketplace]], [[cems]], [[coral-reef-aqualink]], [[grade-nhs]], [[lab-second-brain]], [[fde-capability]], [[hmrc-ai-squad]], [[cadent-regulatory-reporting]], [[chris]], [[massimo-feliciello]]
 - Note: confirmed five projects in flight with an end date of 2027-02-28, moved FDE end to 2027-02-28; Chris on HMRC AI Squad with Florian as introducer; Max and Chris on Cadent with Kyle as introducer.
+
+## [2026-12-17] update | lab website start date | by Massimo
+- Pages: [[lab-showcase-website]], [[ridwan]]
+- Note: set start to 2026-11-20 (Lab Showcase Site meeting) so the dashboard shows Ridwan as engaged on the website; end date not established.

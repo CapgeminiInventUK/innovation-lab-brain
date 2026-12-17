@@ -5,7 +5,7 @@ status: active
 stage: design-build
 client:
 lab_lead:
-start:
+start: 2026-11-20
 end:
 likelihood:
 next_step: "Confirm the published URL, enquiry route and approved case studies"
@@ -60,6 +60,7 @@ Ridwan and Chris are building the lab site (Massimo, 2026-12-17).
 
 | Date | Decision | Source |
 | --- | --- | --- |
+| 2026-12-17 | Start date set to 2026-11-20, the Lab Showcase Site meeting where positioning and architecture were agreed, so Ridwan and Chris show as engaged; end not established | [[2026-11-26-copilot-weekly-review]] |
 | 2026-11-20 | Architecture: private Capgemini GitHub repository connected to Vercel, static site (reported agreement) | [[2026-11-26-copilot-weekly-review]] |
 
 ## Risks
