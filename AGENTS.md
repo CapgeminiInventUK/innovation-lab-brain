@@ -159,7 +159,14 @@ Full guide: [CONTRIBUTING.md](CONTRIBUTING.md). The rules for agents:
 1. Never commit to `main`. Work on a branch named `<type>/<short-description>`: `ingest/`, `update/`, `dash/`, `rules/`, `fix/`.
 2. One logical change per commit. Commit messages: `<type>: <what changed>` (for example `ingest: 2026-12-10 kick-off with sponsor`). End with the co-author line your harness specifies.
 3. Before committing, run `git status` and check that nothing under `raw-sources/` is staged, and that no file contains a credential.
-4. Commit when a step is approved. Push and open a pull request **only when the lead asks**. Never merge a pull request, never force-push, never delete a remote branch, never rewrite history on `main`.
+4. Commit when a step is approved. Push and open a pull request **only when the lead asks**. Never merge a pull request, never force-push, never delete an unmerged branch, never rewrite history on `main`.
+   - **Exception (branch cleanup):** an agent may delete a local or remote
+     branch only when every commit on it is already in `origin/main` (its PR is
+     merged, or `git branch -r --merged origin/main` lists it). Use safe deletes
+     only (`git branch -d`, `git push origin --delete <branch>`), never `-D`.
+     Never delete `main`, the current branch, a branch with an open PR, or a
+     branch with commits not in `origin/main`; report those to the lead instead.
+     The `lab-wiki-weekly-prune` skill does this weekly (see its SKILL.md).
    - **Exception:** a PR opened by the `lab-standup-ingest` scheduled skill may
      auto-merge itself, but only when `dashboard/build.py` passed with no errors.
      Nothing else auto-merges. A PR opened by `lab-wiki-weekly-prune` never
