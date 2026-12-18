@@ -35,6 +35,7 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 ## [2026-12-17] update | agentic-access article and lab MCP server actions | by Massimo
 - Pages: [[lab-showcase-website]]
 - Note: added two actions for Chris and Massimo due 2027-01-31 (from "end of January"): a thought leadership piece on building applications for agentic use, and a lab MCP server; source is the lead's pasted note, original author not established.
+
 ## [2026-12-17] update | team disciplines | by Massimo
 - Pages: [[alex]], [[chris]], [[dhruv]], [[laison]], [[massimo-feliciello]], [[matt]], [[mo]], [[ridwan]], [[serena]]
 - Note: set discipline per Massimo: Alex and Serena Product, Chris Architecture, Dhruv and Laison Engineering, Massimo, Matt and Mo Tech BA, Ridwan UCD (confirmed by Massimo, 2026-12-17).
