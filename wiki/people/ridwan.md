@@ -1,7 +1,7 @@
 ---
 type: person
 name: Ridwan
-discipline:
+discipline: UCD
 role:
 lab_status: member
 joined_lab:

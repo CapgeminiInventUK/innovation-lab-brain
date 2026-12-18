@@ -36,6 +36,10 @@ Append-only. Newest at the bottom. Format (AGENTS.md section 7):
 - Pages: [[lab-showcase-website]]
 - Note: added two actions for Chris and Massimo due 2027-01-31 (from "end of January"): a thought leadership piece on building applications for agentic use, and a lab MCP server; source is the lead's pasted note, original author not established.
 
+## [2026-12-17] update | team disciplines | by Massimo
+- Pages: [[alex]], [[chris]], [[dhruv]], [[laison]], [[massimo-feliciello]], [[matt]], [[mo]], [[ridwan]], [[serena]]
+- Note: set discipline per Massimo: Alex and Serena Product, Chris Architecture, Dhruv and Laison Engineering, Massimo, Matt and Mo Tech BA, Ridwan UCD (confirmed by Massimo, 2026-12-17).
+
 ## [2026-12-18] update | branch cleanup rule and weekly prune | by Massimo
 - Pages: none (rules and skill only)
 - Note: AGENTS.md section 9 now lets agents delete branches fully merged into origin/main (local and remote); lab-wiki-weekly-prune gains a branch cleanup step (v1.1). Unmerged branches and branches with open PRs are never deleted.

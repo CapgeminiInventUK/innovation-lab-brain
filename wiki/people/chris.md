@@ -1,7 +1,7 @@
 ---
 type: person
 name: Chris
-discipline:
+discipline: Architecture
 role:
 lab_status: member
 joined_lab:
