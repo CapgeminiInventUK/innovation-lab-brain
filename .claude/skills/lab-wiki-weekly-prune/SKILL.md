@@ -1,8 +1,8 @@
 ---
 name: lab-wiki-weekly-prune
 owner: lab-leads
-version: "1.0"
-last_reviewed: 2026-12-17
+version: "1.1"
+last_reviewed: 2026-12-18
 scope: project
 ---
 
@@ -12,7 +12,8 @@ scope: project
 
 Sweep the entire `wiki/` for data-quality defects that accumulate across many
 small daily edits (`lab-standup-ingest` and manual ingests alike) and that a
-per-page daily check can't see: duplicates, staleness, broken cross-links, orphans.
+per-page daily check can't see: duplicates, staleness, broken cross-links, orphans. It also tidies Git: it deletes
+local and remote branches that are already fully merged into `main` (step 5).
 This skill never deletes or rewrites content on its own judgement of *what's
 true* — only structural/hygiene issues. Anything that looks like a content
 decision (e.g. "this project looks dead, should it be `discontinued`?") goes to
@@ -60,7 +61,27 @@ light daily check. This skill is deliberately the slower, broader pass.
   reserves status changes for a sourced decision (section 5.6), which this skill
   has no new source for.
 
-### 5. Report, don't fix silently
+### 5. Branch cleanup (local and remote, merged only)
+Runs after the wiki checks, from a clean working tree. It touches no wiki content.
+- `git fetch --prune origin`, then `git switch main && git pull --ff-only`. If
+  `git status` shows uncommitted changes you did not make, skip this step and say so.
+- **Local:** for each branch from `git branch --merged origin/main` (excluding
+  `main` and the current branch) delete it with `git branch -d`. Also delete a
+  local branch whose PR is merged (`gh pr list --state merged --head <branch>`)
+  only if `git rev-list --count origin/main..<branch>` is 0 (squash merges can
+  leave commits that are not ancestors of main; if the count is not 0, do not
+  delete, list it in the digest).
+- **Remote:** for each `origin/*` branch listed by `git branch -r --merged origin/main`
+  (excluding `main` and `HEAD`) that has no open PR (`gh pr list --state open`),
+  delete it with `git push origin --delete <branch>`. Never delete a bot-owned
+  branch with an open PR (for example `renovate/*`).
+- Never use `-D`, `--force` or a pattern/glob delete. Delete by explicit branch name.
+- Anything not clearly merged (unmerged commits, open PR, unclear state) is not
+  deleted: list it in the digest with its name, last commit and PR state.
+- Report what was deleted (names) and what was kept and why. No commit or PR is
+  needed for branch cleanup.
+
+### 6. Report, don't fix silently
 - Open a PR only if step 1 found a mechanical fix worth committing (e.g. a
   frontmatter typo). If the sweep found nothing to *write*, there is no PR — the
   digest-only findings (duplicates, staleness, orphans, missing aliases) go
@@ -81,6 +102,8 @@ the noise budget is different).
 - [ ] Did I only flag, never silently fix, anything that's a content/status
       judgement rather than a structural defect?
 - [ ] Did I check `aliases` and duplicates, not just links?
+- [ ] Did branch cleanup delete only branches fully merged into `origin/main`,
+      by explicit name, and list everything it kept?
 - [ ] Is every digest line specific enough to act on (names the slug, not just
       "a project")?
 
@@ -88,3 +111,5 @@ the noise budget is different).
 - Never auto-merge a prune PR, even a trivial-looking one.
 - Never change a project's `status` or a person's `lab_status` from this skill.
 - Never merge two pages' content automatically because their titles look similar.
+- Never delete a branch that is not fully merged into `origin/main`, has an open PR,
+  or is `main`/the current branch. Never use `-D` or `--force` for branch cleanup.

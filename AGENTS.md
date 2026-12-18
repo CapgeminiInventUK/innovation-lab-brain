@@ -42,6 +42,8 @@ The GitHub repository is private to the CapgeminiInventUK organisation, but ever
 5. **No credentials, tokens or keys** anywhere. If you see one in a source, do not copy it and tell the lead.
 6. **Regulated data** (health, financial account data, special category personal data, client data under NDA terms you are unsure of): stop and ask the lead. They decide whether to consult the Data Privacy Officer.
 7. **Never send anything** (emails, Teams messages, calendar invites) on a lead's behalf from this repository's workflows.
+8. **Third parties in meeting and project pages.** Lab members are named. Client staff and other Capgemini colleagues are referred to by role only (for example "client sponsor", "a senior colleague"), unless a lead says a name is needed. Do not record opinions, endorsements or judgements about a named individual, or anyone's personal availability, working pattern or circumstances. Record what was decided or asked of the lab, not what someone thinks of a person. If a source contains these, leave them out and say so under a `## Left out` heading on the page.
+9. **Check before every commit.** Scan the staged diff for email addresses, phone numbers, URLs with tokens, and the words in rule 3 and 4 (salary, rate, margin, health, sick, leave, performance, rating). Report any hit to the lead before committing.
 
 ## 4. Page types
 
@@ -159,7 +161,14 @@ Full guide: [CONTRIBUTING.md](CONTRIBUTING.md). The rules for agents:
 1. Never commit to `main`. Work on a branch named `<type>/<short-description>`: `ingest/`, `update/`, `dash/`, `rules/`, `fix/`.
 2. One logical change per commit. Commit messages: `<type>: <what changed>` (for example `ingest: 2026-12-10 kick-off with sponsor`). End with the co-author line your harness specifies.
 3. Before committing, run `git status` and check that nothing under `raw-sources/` is staged, and that no file contains a credential.
-4. Commit when a step is approved. Push and open a pull request **only when the lead asks**. Never merge a pull request, never force-push, never delete a remote branch, never rewrite history on `main`.
+4. Commit when a step is approved. Push and open a pull request **only when the lead asks**. Never merge a pull request, never force-push, never delete an unmerged branch, never rewrite history on `main`.
+   - **Exception (branch cleanup):** an agent may delete a local or remote
+     branch only when every commit on it is already in `origin/main` (its PR is
+     merged, or `git branch -r --merged origin/main` lists it). Use safe deletes
+     only (`git branch -d`, `git push origin --delete <branch>`), never `-D`.
+     Never delete `main`, the current branch, a branch with an open PR, or a
+     branch with commits not in `origin/main`; report those to the lead instead.
+     The `lab-wiki-weekly-prune` skill does this weekly (see its SKILL.md).
    - **Exception:** a PR opened by the `lab-standup-ingest` scheduled skill may
      auto-merge itself, but only when `dashboard/build.py` passed with no errors.
      Nothing else auto-merges. A PR opened by `lab-wiki-weekly-prune` never
